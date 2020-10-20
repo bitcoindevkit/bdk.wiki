@@ -7,9 +7,7 @@ Attendees: @afilini, @jraswthorne, @justinmoon, @LLFourn, @notmandatory, @RCasat
 
 ### General
 * New meeting time
-  * Next team meeting: 
-  * Moved one hour up
-  * Nov 3 @ 20:00 UTC 
+  * Next team meeting: Nov 3 @ 20:00 UTC 
   * https://everytimezone.com/s/dd52ad96
   * See .ics calendar file in discord `general` channel
 * Release plan/process
