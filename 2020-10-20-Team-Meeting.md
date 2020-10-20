@@ -1,6 +1,6 @@
 ## Biweekly Team Meetings 
 
-Place: discord General voice channel
+Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)
 Time: Tuesday Oct 20 at 20:00 UTC
 
 Attendees: @afilini, @jraswthorne, @justinmoon, @LLFourn, @notmandatory, @RCasatta, @remyers
