@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Nov 3 at 20:00 UTC
 
-Attendees: afilini, danielabrozzoni, Gus, justinmoon, LLFourn, moneyball Murch, notmandatory, ulrichard, shesek
+Attendees: afilini, danielabrozzoni, Gus, justinmoon, LLFourn, moneyball Murch, notmandatory, ulrichard, remyers, shesek
 
 ### General
 * wiki notes
