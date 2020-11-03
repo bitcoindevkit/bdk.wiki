@@ -9,6 +9,7 @@ Attendees: afilini, danielabrozzoni, Gus, justinmoon, LLFourn, moneyball Murch, 
 * wiki notes
 * @justinmoon Junction and multisig wallets
 * @shesek BWT --descriptor
+* Riccardo joining in Nov
 
 ### BDK
 
