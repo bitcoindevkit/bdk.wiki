@@ -44,7 +44,7 @@ Attendees:
     
 ### BDWallet (USC Student Team)
 
-#### highlights of recent commits
+#### Highlights of recent commits
 * @notmandatory add build variants for testnet (dev) and regtest (local)
 * @notmandatory Add Bitstamp TickerService, use in BalanceFragment
 * @ethanasm Sat / Btc conversion display working
