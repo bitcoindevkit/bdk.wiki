@@ -6,7 +6,9 @@ Time: Tuesday Nov 3 at 20:00 UTC
 Attendees: 
 
 ### General
-* Junction
+* wiki notes
+* @justinmoon Junction and multisig wallets
+* @shesek BWT --descriptor
 
 ### BDK
 
