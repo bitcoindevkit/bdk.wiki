@@ -66,7 +66,7 @@ Attendees:
 * @notmandatory Enable github actions ci pipeline #18 
 
 #### New Issues
-* Update @notmandatory error handling with `thiserror` macro #16 
+* @notmandatory Update error handling with `thiserror` macro #16 
     
 ### BDWallet (USC Student Team)
 
