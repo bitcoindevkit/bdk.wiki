@@ -29,7 +29,7 @@ Attendees:
 * @afilini Switch to "mainline" rust-miniscript #167 • Draft  
 * @justinmoon [wallet] Add witness and redeem scripts to PSBT outputs #169 
 * @LLFourn Eagerly finalize inputs #171
-* @justinmoon[wallet] Don't wrap SignersContainer arguments in Arc #172
+* @justinmoon [wallet] Don't wrap SignersContainer arguments in Arc #172
 
 #### Closed PRs
 * @danielabrozzoni [wallet] Add branch and bound coin selection #148 by danielabrozzoni
