@@ -14,13 +14,12 @@ Attendees:
   * feature flags vs external libs
   * tags and branches
   * release notes, docs, examples 
-  * publishing (crates.io, mvn)
+  * publishing (crates.io, maven)
 
 * roadmap process
   * team vision and goals (`bdk` and other libs )
   * min viable for `0.1.0`
   * min viable for future milestones
-  * feature / bug-fix cadence
   * publishing (github, web)
 
 ### BDK
