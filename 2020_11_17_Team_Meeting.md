@@ -6,6 +6,12 @@ Time: Tuesday Nov 17 at 20:00 UTC
 Attendees: 
 
 ### General
+* roadmap process
+  * team vision and goals (`bdk` and other libs )
+  * min viable for `0.1.0`
+  * min viable for future milestones
+  * publishing (github, web)
+
 * release process
   * [semantic versioning](https://semver.org/)
   * stable & experimental features 
@@ -15,12 +21,6 @@ Attendees:
   * tags and branches
   * release notes, docs, examples 
   * publishing (crates.io, maven)
-
-* roadmap process
-  * team vision and goals (`bdk` and other libs )
-  * min viable for `0.1.0`
-  * min viable for future milestones
-  * publishing (github, web)
 
 ### BDK
 
