@@ -16,6 +16,7 @@ Attendees:
 * @RCassatta Sync #166
 * @afilini Switch to "mainline" rust-miniscript #167 • Draft  
 * @justinmoon [wallet] Add witness and redeem scripts to PSBT outputs #169 
+* @LLFourn Eagerly finalize inputs #171
 
 #### Closed PRs
 * @danielabrozzoni [wallet] Add branch and bound coin selection #148 by danielabrozzoni
