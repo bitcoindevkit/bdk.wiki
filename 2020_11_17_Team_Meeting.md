@@ -11,8 +11,7 @@ Attendees:
 
 ### BDK
 
-#### Open PRs
-* @LLForn Return UTXO struct from coin selection #159 
+#### Open PRs 
 * @RCassatta Sync #166
 * @afilini Switch to "mainline" rust-miniscript #167 • Draft  
 * @justinmoon [wallet] Add witness and redeem scripts to PSBT outputs #169 
@@ -24,6 +23,7 @@ Attendees:
 * @afilini [wallet] Use the branch-and-bound cs by default #162
 * @afilini [keys] impl `GeneratableKey` for `bitcoin::PrivateKey` #163
 * @notmandatory [ci] Remove actions-rs, cleanup names #170 
+* @LLForn Return UTXO struct from coin selection #159
 
 #### New Issues
 * @danielabrozzoni How to calculate TXIN_BASE_WEIGHT? #160
