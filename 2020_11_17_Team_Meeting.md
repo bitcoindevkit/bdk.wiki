@@ -32,7 +32,7 @@ Attendees:
 * @justinmoon [wallet] Don't wrap SignersContainer arguments in Arc #172
 
 #### Closed PRs
-* @danielabrozzoni [wallet] Add branch and bound coin selection #148 by danielabrozzoni
+* @danielabrozzoni [wallet] Add branch and bound coin selection #148
 * @afilini [wallet] Take both spending policies into account in create_tx #158
 * @afilini [wallet] Use the branch-and-bound cs by default #162
 * @afilini [keys] impl `GeneratableKey` for `bitcoin::PrivateKey` #163
