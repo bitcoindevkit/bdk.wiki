@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Nov 17 at 20:00 UTC
 
-Attendees: afilini, justinmoon, LLFourn, moneyball, Murch, RCasatta, thunderbiscuit
+Attendees: afilini, justinmoon, LLFourn, moneyball, Murch, notmandatory, RCasatta, thunderbiscuit
 
 ### General
 * roadmap process (deferred to future meeting)
