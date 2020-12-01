@@ -79,6 +79,8 @@ Attendees:
 
 #### Open PRs
 * @thunderbiscuit Update Readme #22 (Draft)
+
+#### Closed PRs
 * @notmandatory Add CONTRIBUTING.md and CHANGELOG.md #20
 
 #### New Issues
