@@ -53,7 +53,7 @@ Attendees:
 * @github-actions RUSTSEC-2020-0016: `net2` crate has been deprecated; use `socket2` instead #186
 * @notmandatory Add missing docs #192
 * @notmandatory Test the descriptor policy module #193
-* @notmandatory Add "experimenal" feature and require it for experimenal features #195
+* @notmandatory Add "experimental" feature and require it for experimental features #195
 * @remyers Validate block header data from multiple public data sources #198
 * @benma PSBT missing PSBT_IN_NON_WITNESS_UTXO and PSBT_GLOBAL_XPUB fields - add support to add those in the repl CLI #199
 * @justinmoon no_std support #205
