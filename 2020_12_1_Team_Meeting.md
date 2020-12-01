@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Dec 1 at 20:00 UTC
 
-Attendees: 
+Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, remyers
 
 ### General
 * `0.2.0` release 
