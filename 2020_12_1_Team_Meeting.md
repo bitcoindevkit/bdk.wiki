@@ -45,10 +45,10 @@ Attendees:
 #### New Issues
 
 * @justinmoon Tests fail to compile for WASM target bug tests #175
-* @afilini More private sync using Electrum enhancement module-blockchain #176
-* @RCasatta Progress as numerator/denominator enhancement module-blockchain #177
+* @afilini More private sync using Electrum #176
+* @RCasatta Progress as numerator/denominator #177
 * @notmandatory Investigate using `testcontainers-rs` in github-actions CI tests ci #179
-* @LLFourn Make it easy to fund your wallet in bdk enhancement module-wallet tests #180
+* @LLFourn Make it easy to fund your wallet in bdk #180
 * @afilini Remove pinned `cc` crate bug #183
 * @github-actions RUSTSEC-2020-0016: `net2` crate has been deprecated; use `socket2` instead #186
 * @notmandatory Add missing docs #192
