@@ -7,12 +7,12 @@ Attendees:
 
 ### General
 * @justinmoon square crypto grant
+* @thunderbiscuit [padawan-wallet](https://github.com/thunderbiscuit/padawan-wallet)
 * `0.2.0` release 
   * need to finish docs and tests
   * mark incomplete modules as "experimental"
   * see [project board](https://github.com/bitcoindevkit/bdk/projects/1)
   * release notes
-* @thunderbiscuit [padawan-wallet](https://github.com/thunderbiscuit/padawan-wallet)
 * Skip next team meeting on Dec 29?
 
 ### BDK
