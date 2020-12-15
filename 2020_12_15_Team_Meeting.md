@@ -3,15 +3,20 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Dec 15 at 20:00 UTC
 
-Attendees: 
+Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, thunderbiscuit
 
 ### General
 * @justinmoon square crypto grant
 * @thunderbiscuit [padawan-wallet](https://github.com/thunderbiscuit/padawan-wallet)
 * `0.2.0` release 
-  * tagging issues and PRs
+  * adding issues and PRs to release
   * see [project board](https://github.com/bitcoindevkit/bdk/projects/1)
-* Skip next team meeting on Dec 29?
+* Skip next team meeting on Dec 29? Yes, next team chat will be Jan 12
+* Requested Pairing and/or Tech Talks
+  * general code walk through with Alekos
+  * no-std and microcontrollers with Justin and Alekos
+  * machine learning for fee estimation with Riccardo
+  * LDK language bindings with Arik
 
 ### BDK
 
