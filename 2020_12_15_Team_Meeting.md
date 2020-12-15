@@ -9,7 +9,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, thunderb
 * @justinmoon square crypto grant
 * @thunderbiscuit [padawan-wallet](https://github.com/thunderbiscuit/padawan-wallet)
 * `0.2.0` release 
-  * adding issues and PRs to release
+  * required issues and PRs tagged to release
   * see [project board](https://github.com/bitcoindevkit/bdk/projects/1)
 * Skip next team meeting on Dec 29? Yes, next team chat will be Jan 12
 * Requested Pairing and/or Tech Talks
