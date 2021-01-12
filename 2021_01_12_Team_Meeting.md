@@ -1,7 +1,7 @@
 ## Biweekly Team Meetings 
 
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
-Time: Tuesday Jan 11 at 20:00 UTC
+Time: Tuesday Jan 12 at 20:00 UTC
 
 Attendees: 
 
