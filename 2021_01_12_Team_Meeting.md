@@ -7,7 +7,7 @@ Attendees:
 
 ### General
 * `bdk-cli` [`0.1.0` release](https://github.com/bitcoindevkit/bdk-cli/releases/tag/v0.1.0)
-* @danielabrozzoni speaking at [BitDevsLA Dec 21st](https://bitdevsla.org/socratic-seminar-17/)
+* @danielabrozzoni speaking at [BitDevsLA Jan 21st](https://bitdevsla.org/socratic-seminar-17/)
 * @remyers, @willcl_ark, and @fode [HRF Grant](https://bitcoinmagazine.com/articles/human-rights-foundation-provides-grants-to-specter-lot49)
 
 ### BDK
