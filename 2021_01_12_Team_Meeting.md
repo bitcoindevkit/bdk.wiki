@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Jan 12 at 20:00 UTC
 
-Attendees: 
+Attendees: afilini, fode, justinmoon, LLFourn, Murch, notmandatory, RCasatta, remyers, sebx2a, thunderbiscuit
 
 ### General
 * `bdk-cli` [`0.1.0` release](https://github.com/bitcoindevkit/bdk-cli/releases/tag/v0.1.0)
