@@ -9,7 +9,7 @@ Attendees: afilini, fode, justinmoon, LLFourn, Murch, notmandatory, RCasatta, re
 * `bdk-cli` [`0.1.0` release](https://github.com/bitcoindevkit/bdk-cli/releases/tag/v0.1.0)
 * @danielabrozzoni speaking at [BitDevsLA Jan 21st](https://bitdevsla.org/socratic-seminar-17/)
 * @remyers, @willcl_ark, and @fode [HRF Grant](https://bitcoinmagazine.com/articles/human-rights-foundation-provides-grants-to-specter-lot49)
-* @afilini preparing next monthly release for BDK [`v0.3.0`](https://github.com/bitcoindevkit/bdk/tree/release/0.3.0)  
+* @afilini preparing next [monthly release](https://github.com/bitcoindevkit/bdk/blob/master/DEVELOPMENT_CYCLE.md) for BDK [`v0.3.0`](https://github.com/bitcoindevkit/bdk/tree/release/0.3.0)  
 * @murch [bech32 vs bech32m](https://bitcoin.stackexchange.com/questions/100434/what-is-the-difference-between-native-segwit-and-bech32) and tracking [taproot support](https://github.com/rust-bitcoin/rust-bitcoin/issues/503)
 
 ### BDK
