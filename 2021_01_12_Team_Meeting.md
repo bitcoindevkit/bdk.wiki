@@ -7,6 +7,8 @@ Attendees:
 
 ### General
 * `bdk-cli` [`0.1.0` release](https://github.com/bitcoindevkit/bdk-cli/releases/tag/v0.1.0)
+* @danielabrozzoni speaking at [BitDevsLA Dec 21st](https://bitdevsla.org/socratic-seminar-17/)
+* @remyers, @willcl_ark, and @fode [HRF Grant](https://bitcoinmagazine.com/articles/human-rights-foundation-provides-grants-to-specter-lot49)
 
 ### BDK
 
@@ -53,9 +55,7 @@ Attendees:
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
 
-#### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
-
-* @thunderbiscuit "Delete wallet" functionality discussion [#23](https://github.com/bitcoindevkit/bdk-jni/issues/23)  
+#### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+) 
     
 ### BDWallet (USC Student Team)
 
