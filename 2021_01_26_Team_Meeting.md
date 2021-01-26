@@ -19,6 +19,8 @@ Attendees: TBD
 * @afilini [signer] Add `Signer::id()` and impl `Eq` for `dyn Signer` [#270](https://github.com/bitcoindevkit/bdk/pull/270)
 * @afilini Add a function to return the version of BDK at runtime [#271](https://github.com/bitcoindevkit/bdk/pull/271)
 * @notmandatory [keys] Add mnemonic_to_master helper function [#272](https://github.com/bitcoindevkit/bdk/pull/272) 
+* @afilini Fix the crate version in `src/lib.rs` [#273](https://github.com/bitcoindevkit/bdk/pull/273)
+* @afilini [keys] Improve the API of `DerivableKey`[#274](https://github.com/bitcoindevkit/bdk/pull/274)
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-12..2021-01-26+)
 
