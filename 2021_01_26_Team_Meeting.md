@@ -18,6 +18,7 @@ Attendees: TBD
 * @notmandatory [ci] Update start-core.sh to create default wallet for bitcoind 0.21.0 [#269](https://github.com/bitcoindevkit/bdk/pull/269) • Draft
 * @afilini [signer] Add `Signer::id()` and impl `Eq` for `dyn Signer` [#270](https://github.com/bitcoindevkit/bdk/pull/270)
 * @afilini Add a function to return the version of BDK at runtime [#271](https://github.com/bitcoindevkit/bdk/pull/271)
+* @notmandatory [keys] Add mnemonic_to_master helper function [#272](https://github.com/bitcoindevkit/bdk/pull/272) 
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-12..2021-01-26+)
 
