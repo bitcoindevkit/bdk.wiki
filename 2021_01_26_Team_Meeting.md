@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Jan 26 at 20:00 UTC
 
-Attendees: TBD
+Attendees: afilini, justinmoon, Murch, notmandatory, tcharding, thunderbiscuit
 
 ### General
 * @afinili BDK [`v0.3.0`](https://github.com/bitcoindevkit/bdk/tree/release/0.3.0) release
