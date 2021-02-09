@@ -9,8 +9,10 @@ Attendees:
 
 * Next BDK release, feature freeze ~Feb 10 (tomorrow), release ~Feb 17
 * @afilini experimenting with new language binding approaches, see [#232]
+* @thunderbiscuit working on a ["Bitcoindevkit by Example"] page
 
 [#232]: https://github.com/bitcoindevkit/bdk/issues/232
+["Bitcoindevkit by Example"]: https://thunderbiscuit.github.io/bitcoindevkit-by-example/
 
 ### BDK
 
