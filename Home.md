@@ -18,4 +18,4 @@
 
 #### Next Meeting
 
-* [2021-02-09 @ 20:00 UTC](2021_02_08_Team_Meeting)
+* [2021-02-09 @ 20:00 UTC](2021_02_09_Team_Meeting)
