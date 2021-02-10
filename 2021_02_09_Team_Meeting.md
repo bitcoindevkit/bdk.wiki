@@ -7,7 +7,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, tchardin
 
 ### General
 
-* Next BDK release, feature freeze ~Feb 10 (tomorrow), release ~Feb 17
+* Next BDK release `0.4.0`, feature freeze ~Feb 10 (tomorrow), release ~Feb 17
 * @afilini experimenting with new language binding approaches, see [#232]
 * @thunderbiscuit working on a ["Bitcoindevkit by Example"] page
 
