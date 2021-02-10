@@ -33,6 +33,9 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, tchardin
 * @LLFourn, Migrate `Wallet::build_fee_bump` to a `TxBuilder` method. [#280]
 * @LLFourn, Remove Database type paramter from CoinSelectionAlgorithm [#281]
 
+[#280]: https://github.com/bitcoindevkit/bdk/issues/280
+[#281]: https://github.com/bitcoindevkit/bdk/issues/281
+
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-26..2021-02-09+)
 
 ### BDK-CLI
