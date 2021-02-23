@@ -24,10 +24,12 @@ Attendees:
 * @LLFourn Add add_foreign_utxo [#279]
 * @tcharding 126 clippy [#285]
 * @Rcasatta Policy improvements [#296] • Draft 
+* @afilini [descriptor] Ensure that there are no duplicated keys [#297] 
 
 [#279]:https://github.com/bitcoindevkit/bdk/pull/279
 [#285]:https://github.com/bitcoindevkit/bdk/pull/285
 [#296]:https://github.com/bitcoindevkit/bdk/pull/296
+[#297]:https://github.com/bitcoindevkit/bdk/pull/297
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-02-09..2021-02-23+)
 
