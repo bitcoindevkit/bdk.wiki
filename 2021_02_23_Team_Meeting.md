@@ -10,7 +10,8 @@ Attendees:
 * Should we try recording these meetings to share in addition to notes?
 * BDK [Release v0.4.0] is out!
 * BDK Release v0.3.0 mentioned in [Bitcoin Optech Newsletter #136]
-* Should we update how BDK is licensed? See licensing [twitter thread] and [choosing advice]  
+* Should we update how BDK is licensed? See licensing [twitter thread] and [choosing advice] 
+* @Rcasatta update on his fee estimation research
 
 [Release v0.4.0]: https://bitcoindevkit.org/blog/2021/02/release-v0.4.0/
 [twitter thread]: https://twitter.com/garrett/status/1357449574567317504?s=19
