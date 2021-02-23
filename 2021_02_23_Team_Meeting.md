@@ -76,8 +76,10 @@ Attendees:
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
 * @notmandatory Change 'Bitfinex' to 'Bitfinex/Tether' on 'Supporters' page [#28]
+* @notmandatory Add spending policy demo blog post [#29] • Draft
 
 [#28]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/28
+[#29]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/29
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-02-09..2021-02-23+)
 
