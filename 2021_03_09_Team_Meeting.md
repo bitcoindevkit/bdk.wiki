@@ -10,7 +10,7 @@ Attendees:
 * Streaming meetings (2nd try)
 * Who's going to [Bitcoin 2021](https://b.tc/conference) in Miami? 
 * LDK collaboration
-*
+* Blog post ideas?
 
 ### BDK
 
