@@ -8,15 +8,20 @@ Attendees:
 ### General
 
 * Streaming meetings (2nd try)
-* Who's going to [Bitcoin 2021](https://b.tc/conference) in Miami? 
+* Anyone going to [Bitcoin 2021](https://b.tc/conference) in Miami? 
 * LDK collaboration
-* Blog post ideas?
 
 ### BDK
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* 
+* @RCasatta Policy improvements [#296]
+* @davemo88 add `get_psbt_input` function to Wallet [#304]
+* @notmandatory Add wallet get_unused_address() function [#305] • Draft
+
+[#296]:https://github.com/bitcoindevkit/bdk/pull/296
+[#304]:https://github.com/bitcoindevkit/bdk/pull/304
+[#305]:https://github.com/bitcoindevkit/bdk/pull/305
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-02-23..2021-03-09+)
 
@@ -28,7 +33,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* 
+* No open PRs
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-02-23..2021-03-09+)
 
@@ -38,7 +43,9 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* 
+* @notmandatory Upgrade 'bdk' version, add extended key API [#26] • Draft
+
+[#26]:https://github.com/bitcoindevkit/bdk-jni/pull/26
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-02-23..2021-03-09+)
 
@@ -48,7 +55,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* 
+* No open PRs
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-02-23..2021-03-09+)
 
