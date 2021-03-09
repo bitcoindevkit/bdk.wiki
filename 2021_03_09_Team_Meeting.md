@@ -3,13 +3,16 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Mar 09 at 20:00 UTC
 
-Attendees: 
+Attendees: afilini, johncantrell97, metaclips, Murch, notmandatory, RCasatta, sebx2a, thunderbiscuit
 
 ### General
 
 * Streaming meetings (2nd try)
 * Anyone going to [Bitcoin 2021](https://b.tc/conference) in Miami? 
 * LDK collaboration
+* @RCasatta thinking about how to add features from his [rust-paper-wallet] project into `bdk-cli` 
+
+[rust-paper-wallet]:https://github.com/RCasatta/rusty-paper-wallet
 
 ### BDK
 
