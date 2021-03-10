@@ -17,7 +17,8 @@
 * [2021-01-26 @ 20:00 UTC](2021_01_26_Team_Meeting)
 * [2021-02-09 @ 20:00 UTC](2021_02_09_Team_Meeting)
 * [2021-02-23 @ 20:00 UTC](2021_02_23_Team_Meeting)
+* [2021-03-09 @ 20:00 UTC](2021_03_09_Team_Meeting)
 
 #### Next Meeting
 
-* [2021-03-09 @ 20:00 UTC](2021_03_09_Team_Meeting)
+* [2021-03-23 @ 20:00 UTC](2021_03_23_Team_Meeting)
