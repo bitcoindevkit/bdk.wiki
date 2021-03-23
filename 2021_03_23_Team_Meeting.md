@@ -28,6 +28,10 @@ Attendees:
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
 
+* @LLFourn Chain notification API [#306]
+
+[#306]: https://github.com/bitcoindevkit/bdk/issues/306  
+
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-09..2021-03-23+)
 
 ### BDK-CLI
@@ -61,3 +65,7 @@ Attendees:
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
+
+* @afilini Remove the unnecessary --features electrum,repl in the cli instructions [#30]
+
+[#30]: https://github.com/bitcoindevkit/bitcoindevkit.org/issues/30
