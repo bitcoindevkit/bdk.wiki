@@ -7,13 +7,22 @@ Attendees:
 
 ### General
 
-* TBD
+* BDK Release [v0.5.0] is out!
+* @steve Web page for projects using BDK, do we have enough?
+
+[v0.5.0]: https://bitcoindevkit.org/blog/2021/03/release-v0.5.0/
 
 ### BDK
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* TBD
+* @davemo88 add get_psbt_input [#310]
+* @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
+* @notmandatory Fixes to 0.5.1-dev for master branch [#313] 
+
+[#310]: https://github.com/bitcoindevkit/bdk/pull/310
+[#312]: https://github.com/bitcoindevkit/bdk/pull/312
+[#313]: https://github.com/bitcoindevkit/bdk/pull/313
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-09..2021-03-23+)
 
@@ -25,7 +34,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* none
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
 
@@ -35,7 +44,9 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* @notmandatory Upgrade 'bdk' version, add extended key API [#26]
+
+[#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
 
@@ -45,7 +56,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* none
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-09..2021-03-23+)
 
