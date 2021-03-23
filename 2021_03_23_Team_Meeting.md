@@ -3,15 +3,17 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Mar 23 at 20:00 UTC
 
-Attendees: 
+Attendees: afilini, davemo88, futurepaul, LLFourn, notmandatory, RCasatta, sebx2a, thunderbiscuit
 
 ### General
 
 * BDK Release [v0.5.0] is out!
 * @afilini hello-ffi language bindings experiment
 * @steve Web page for projects using BDK, do we have enough?
+* @RCasatta [rusty-paper-wallet] with multisig descriptors
 
 [v0.5.0]: https://bitcoindevkit.org/blog/2021/03/release-v0.5.0/
+[rusty-paper-wallet]: https://github.com/RCasatta/rusty-paper-wallet
 
 ### BDK
 
