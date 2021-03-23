@@ -8,6 +8,7 @@ Attendees:
 ### General
 
 * BDK Release [v0.5.0] is out!
+* @afilini hello-ffi language bindings experiment
 * @steve Web page for projects using BDK, do we have enough?
 
 [v0.5.0]: https://bitcoindevkit.org/blog/2021/03/release-v0.5.0/
