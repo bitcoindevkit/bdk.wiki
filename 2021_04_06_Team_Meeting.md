@@ -23,18 +23,20 @@ Attendees:
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
 * @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
-* @LLFourn Use tagged serialization for blockchain config [#314] • Approved
 * @RCasatta Bump CI to Rust 1.51.0 [#319] • Approved
-* @da-kami Avoid over-/underflow error in coin_select [#320] • Approved
 * @RCasatta Policy refactor, with timelocks [#321]  
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
-[#314]: https://github.com/bitcoindevkit/bdk/pull/314
 [#319]: https://github.com/bitcoindevkit/bdk/pull/319
-[#320]: https://github.com/bitcoindevkit/bdk/pull/320
 [#321]: https://github.com/bitcoindevkit/bdk/pull/321
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-23..2021-04-06+)
+
+* @LLFourn Use tagged serialization for blockchain config [#314]
+* @da-kami Avoid over-/underflow error in coin_select [#320]
+
+[#314]: https://github.com/bitcoindevkit/bdk/pull/314
+[#320]: https://github.com/bitcoindevkit/bdk/pull/320
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
