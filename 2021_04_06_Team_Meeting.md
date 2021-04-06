@@ -36,7 +36,7 @@ Attendees:
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
-* @ulrichard Cannot enable rbf again when bumping bug [#315] 
+* @ulrichard Cannot enable rbf again when bumping • bug [#315] 
 
 [#315]: https://github.com/bitcoindevkit/bdk/issues/315
 
