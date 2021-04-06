@@ -26,7 +26,7 @@ Attendees:
 * @LLFourn Use tagged serialization for blockchain config [#314] • Approved
 * @RCasatta Bump CI to Rust 1.51.0 [#319] • Approved
 * @da-kami Avoid over-/underflow error in coin_select [#320] • Approved
-* @RCasatta Policy refactor, with timelocks [#321] • Draft  
+* @RCasatta Policy refactor, with timelocks [#321]  
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
 [#314]: https://github.com/bitcoindevkit/bdk/pull/314
