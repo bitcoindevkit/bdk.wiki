@@ -7,6 +7,7 @@ Attendees:
 
 ### General
 
+* Alekos receives [Brink grant]! 
 * Feature freeze for 0.6.0 starts tomorrow 4/7 until release ~4/14
 * @lvaccaro, [btctipserver] 
 * @RCasatta, [rusty-paper-wallet blog post]
@@ -15,6 +16,7 @@ Attendees:
 [btctipserver]: https://github.com/lvaccaro/btctipserver
 [work stream videos]: https://www.youtube.com/playlist?list=PLI3WGAPhdaQJdLxfspfiBeW4sI-hJvixs
 [rusty-paper-wallet blog post]: https://bitcoindevkit.org/blog/2021/03/descriptor-based-paper-wallets/
+[Brink grant]: https://brink.dev/blog/2021/03/31/grantees/
 
 ### BDK
 
