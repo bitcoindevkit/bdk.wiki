@@ -7,23 +7,38 @@ Attendees:
 
 ### General
 
-* TBD
+* Feature freeze for 0.6.0 starts tomorrow 4/7 until release ~4/14
+* @lvaccaro, [btctipserver] 
+* @RCasatta, [rusty-paper-wallet blog post]
+* @alekos, ffi-bindings [work stream videos]
+
+[btctipserver]: https://github.com/lvaccaro/btctipserver
+[work stream videos]: https://www.youtube.com/playlist?list=PLI3WGAPhdaQJdLxfspfiBeW4sI-hJvixs
+[rusty-paper-wallet blog post]: https://bitcoindevkit.org/blog/2021/03/descriptor-based-paper-wallets/
 
 ### BDK
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* TBD 
+* @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
+* @LLFourn Use tagged serialization for blockchain config [#314] • Approved
+* @RCasatta Bump CI to Rust 1.51.0 [#319] • Approved
+* @da-kami Avoid over-/underflow error in coin_select [#320] • Approved
+* @RCasatta Policy refactor, with timelocks [#321] • Draft  
 
-[#310]: https://github.com/bitcoindevkit/bdk/pull/310
+[#312]: https://github.com/bitcoindevkit/bdk/pull/312
+[#314]: https://github.com/bitcoindevkit/bdk/pull/314
+[#319]: https://github.com/bitcoindevkit/bdk/pull/319
+[#320]: https://github.com/bitcoindevkit/bdk/pull/320
+[#321]: https://github.com/bitcoindevkit/bdk/pull/321
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-23..2021-04-06+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
-* TBD
+* @ulrichard Cannot enable rbf again when bumping bug [#315] 
 
-[#306]: https://github.com/bitcoindevkit/bdk/issues/306  
+[#315]: https://github.com/bitcoindevkit/bdk/issues/315
 
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-23..2021-04-06+)
 
@@ -31,7 +46,9 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* @notmandatory Bump 'bdk' and 'bdk-macros' versions, fix docs.rs build features [#24]
+
+[#24]: https://github.com/bitcoindevkit/bdk-cli/issues/24
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
@@ -41,7 +58,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* None
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
@@ -53,12 +70,12 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* None
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
-* TBD
+* None
 
 [#30]: https://github.com/bitcoindevkit/bitcoindevkit.org/issues/30
