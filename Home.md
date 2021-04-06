@@ -4,22 +4,33 @@
 
 [Calendar File](https://gist.githubusercontent.com/notmandatory/3856aa86d2a29032da2aba86d9ba7606/raw/d62c71863d7928cc491ab8d3292d88de903a133c/iCal-BDK-Team-Meeting-Recurring.ics)
 
-#### Notes
-
-* [2020-09-22 @ 17:00 UTC](2020_09_22_Team_Meeting)
-* [2020-10-06 @ 17:00 UTC](2020_10_06_Team_Meeting)
-* [2020-10-20 @ 20:00 UTC](2020_10_20_Team_Meeting)
-* [2020-11-03 @ 20:00 UTC](2020_11_03_Team_Meeting)
-* [2020-11-17 @ 20:00 UTC](2020_11_17_Team_Meeting)
-* [2020-12-1 @ 20:00 UTC](2020_12_1_Team_Meeting)
-* [2020-12-15 @ 20:00 UTC](2020_12_15_Team_Meeting)
-* [2021-01-12 @ 20:00 UTC](2021_01_12_Team_Meeting)
-* [2021-01-26 @ 20:00 UTC](2021_01_26_Team_Meeting)
-* [2021-02-09 @ 20:00 UTC](2021_02_09_Team_Meeting)
-* [2021-02-23 @ 20:00 UTC](2021_02_23_Team_Meeting)
-* [2021-03-09 @ 20:00 UTC](2021_03_09_Team_Meeting)
-* [2021-03-23 @ 20:00 UTC](2021_03_23_Team_Meeting)
-
 #### Next Meeting
 
 * [2021-04-06 @ 20:00 UTC](2021_04_06_Team_Meeting)
+
+#### Prior Meeting Notes
+
+* [2021-03-23 @ 20:00 UTC](2021_03_23_Team_Meeting)
+* [2021-03-09 @ 20:00 UTC](2021_03_09_Team_Meeting)
+* [2021-02-23 @ 20:00 UTC](2021_02_23_Team_Meeting)
+* [2021-02-09 @ 20:00 UTC](2021_02_09_Team_Meeting)
+* [2021-01-26 @ 20:00 UTC](2021_01_26_Team_Meeting)
+* [2021-01-12 @ 20:00 UTC](2021_01_12_Team_Meeting)
+* [2020-12-15 @ 20:00 UTC](2020_12_15_Team_Meeting)
+* [2020-12-1 @ 20:00 UTC](2020_12_1_Team_Meeting)
+* [2020-11-17 @ 20:00 UTC](2020_11_17_Team_Meeting)
+* [2020-11-03 @ 20:00 UTC](2020_11_03_Team_Meeting)
+* [2020-10-20 @ 20:00 UTC](2020_10_20_Team_Meeting)
+* [2020-10-06 @ 17:00 UTC](2020_10_06_Team_Meeting)
+* [2020-09-22 @ 17:00 UTC](2020_09_22_Team_Meeting)
+
+
+
+
+
+
+
+
+
+
+
