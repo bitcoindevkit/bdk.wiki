@@ -7,7 +7,10 @@ Attendees:
 
 ### General
 
-* TBD
+* Project roadmap, [bitpayserver example](https://github.com/orgs/btcpayserver/projects/9)
+* Nakamoto integration, [#268](https://github.com/bitcoindevkit/bdk/issues/268)
+* Web refresh
+* Language bindings update
 
 ### BDK
 
