@@ -8,9 +8,9 @@ Attendees:
 ### General
 
 * Project roadmap, [bitpayserver example](https://github.com/orgs/btcpayserver/projects/9)
-* Nakamoto integration, [#268](https://github.com/bitcoindevkit/bdk/issues/268)
-* Web refresh
+* Compact block filter multi-peer validation and possible Nakamoto integration, [#268](https://github.com/bitcoindevkit/bdk/issues/268)
 * Language bindings update
+* Web refresh
 
 ### BDK
 
