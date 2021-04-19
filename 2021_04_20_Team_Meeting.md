@@ -12,7 +12,6 @@ Attendees:
 * LDK/BDK coordination
 * Security, dependencies, MSRV
 * Language bindings approach, [#232](https://github.com/bitcoindevkit/bdk/issues/232)
-* Compact block filter multi-peer validation and possible Nakamoto integration, [#268](https://github.com/bitcoindevkit/bdk/issues/268)
 
 ### BDK
 
