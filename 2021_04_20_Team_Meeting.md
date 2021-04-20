@@ -17,24 +17,23 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* TBD
+* @davemo88 split Signer into InputSigner and TransactionSigner #312 • Draft 
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
-[#319]: https://github.com/bitcoindevkit/bdk/pull/319
-[#321]: https://github.com/bitcoindevkit/bdk/pull/321
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-06..2021-04-20+)
 
-* TBD
-
-[#314]: https://github.com/bitcoindevkit/bdk/pull/314
-[#320]: https://github.com/bitcoindevkit/bdk/pull/320
-
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
-* TBD
+* @notmandatory Remove or rotate Github secrets ci [#329]
+* @notmandatory Create source based code coverage reports ci [#330]
+* @notmandatory Support for MSRV shipped with Debian stable for default features discussion [#331]
+* @notmandatory Coin selection algorithm optimized for LN discussion [#332]
 
-[#315]: https://github.com/bitcoindevkit/bdk/issues/315
+[#329]: https://github.com/bitcoindevkit/bdk/issues/329
+[#330]: https://github.com/bitcoindevkit/bdk/issues/330
+[#331]: https://github.com/bitcoindevkit/bdk/issues/331
+[#332]: https://github.com/bitcoindevkit/bdk/issues/332
 
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-06..2021-04-20+)
 
@@ -42,7 +41,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* None
 
 [#24]: https://github.com/bitcoindevkit/bdk-cli/issues/24
 
@@ -54,7 +53,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* None
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
@@ -66,12 +65,14 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+*  @vmenond Updated section 1 to replace ku with bdk-cli [#41]
+
+[#41]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/41
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
-* TBD
+* None
 
 [#30]: https://github.com/bitcoindevkit/bitcoindevkit.org/issues/30
