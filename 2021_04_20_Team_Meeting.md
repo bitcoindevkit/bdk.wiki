@@ -17,7 +17,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* @davemo88 split Signer into InputSigner and TransactionSigner #312 • Draft 
+* @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft 
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
 
