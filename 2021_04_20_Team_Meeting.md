@@ -10,7 +10,7 @@ Attendees:
 * Project roadmap, [bitpayserver example](https://github.com/orgs/btcpayserver/projects/9)
 * Public dev event, hackathon, etc.
 * LDK/BDK coordination
-* Security, dependencies, MSRV
+* Security, dependencies, MSRV [#331](https://github.com/bitcoindevkit/bdk/issues/331)
 * Language bindings approach, [#232](https://github.com/bitcoindevkit/bdk/issues/232)
 
 ### BDK
