@@ -7,7 +7,7 @@ Attendees:
 
 ### General
 
-* Project roadmap, [bitpayserver example](https://github.com/orgs/btcpayserver/projects/9)
+* Project roadmap, [bitpayserver example](https://github.com/orgs/btcpayserver/projects/9), [draft - bdk](https://github.com/orgs/bitcoindevkit/projects/4)
 * Public dev event, hackathon, etc.
 * LDK/BDK coordination
 * Security, dependencies, MSRV [#331](https://github.com/bitcoindevkit/bdk/issues/331)
