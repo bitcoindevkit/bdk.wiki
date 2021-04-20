@@ -18,8 +18,10 @@ Attendees:
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
 * @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft 
+* @afilini Use non_witness_utxo when making SegWit signatures to mitigate the "SegWit bug" [#333]
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
+[#333]: https://github.com/bitcoindevkit/bdk/pull/333
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-06..2021-04-20+)
 
