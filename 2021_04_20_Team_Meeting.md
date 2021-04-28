@@ -3,7 +3,7 @@
 Place: [Discord General voice channel](https://discord.gg/ZFF4jbg)  
 Time: Tuesday Apr 20 at 20:00 UTC
 
-Attendees: 
+Attendees: 0xvaccaro, afilini, johncantrell97, kevinmulcrone, LLFourn, moneyball, notmandatory, Raj, RCasatta, thunderbiscuit
 
 ### General
 
