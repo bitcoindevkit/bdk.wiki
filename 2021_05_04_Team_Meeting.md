@@ -7,27 +7,28 @@ Attendees:
 
 ### General
 
-* TBD
+* Anyone interested, checkout/comment on "Bitcoin DevUX Event(s)" [planning doc](https://docs.google.com/document/d/1cHn9sURqP3E23l7H6fXRqnFsVqJ6xPHFHCEihR0K2Hg/edit)
+* @afilini live debian image with `rusty-paper-wallet` and `bdk-cli` preinstalled
 
 ### BDK
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* TBD
+* @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
+* @afilini Use non_witness_utxo when making SegWit signatures to mitigate the "SegWit bug" [#333] 
+* @LLFourn Make wallet methods take &mut psbt [#336] 
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
 [#333]: https://github.com/bitcoindevkit/bdk/pull/333
+[#336]: https://github.com/bitcoindevkit/bdk/pull/336
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-20..2021-05-04+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
 
-* TBD
+* @ulrichard signature problems with add_foreign_utxo [#334] 
 
-[#329]: https://github.com/bitcoindevkit/bdk/issues/329
-[#330]: https://github.com/bitcoindevkit/bdk/issues/330
-[#331]: https://github.com/bitcoindevkit/bdk/issues/331
-[#332]: https://github.com/bitcoindevkit/bdk/issues/332
+[#334]: https://github.com/bitcoindevkit/bdk/issues/334
 
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-20..2021-05-04+)
 
@@ -35,9 +36,9 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* @vmenond extended bdk-cli key derive to output xprv [#25] 
 
-[#24]: https://github.com/bitcoindevkit/bdk-cli/issues/24
+[#25]: https://github.com/bitcoindevkit/bdk-cli/issues/25
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
 
@@ -53,13 +54,15 @@ Attendees:
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
 
-#### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+) 
+#### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
+
+* None
 
 ### bitcoindevkit.org
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-*  TBD
+* None
 
 [#41]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/41
 
@@ -67,6 +70,6 @@ Attendees:
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
 
-* TBD
+* None
 
 [#30]: https://github.com/bitcoindevkit/bitcoindevkit.org/issues/30
