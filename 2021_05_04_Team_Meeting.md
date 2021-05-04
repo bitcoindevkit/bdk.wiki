@@ -9,6 +9,7 @@ Attendees:
 
 * Anyone interested, checkout/comment on "Bitcoin DevUX Event(s)" [planning doc](https://docs.google.com/document/d/1cHn9sURqP3E23l7H6fXRqnFsVqJ6xPHFHCEihR0K2Hg/edit)
 * @afilini live debian image with `rusty-paper-wallet` and `bdk-cli` preinstalled
+* @afilini bdk feature freeze for 0.7.0 is tomorrow May 5th
 
 ### BDK
 
