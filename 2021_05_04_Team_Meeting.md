@@ -45,6 +45,16 @@ Attendees:
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04+)
 
+### ldk-c-bindings
+
+#### [New PRs](https://github.com/lightningdevkit/ldk-c-bindings/pulls?q=is%3Apr+author%3Aafilini+sort%3Acreated-asc+created%3A2021-04-20..2021-05-04)
+
+* @afilini Minor cleanup/refactoring (*merged*) [#16]
+* @afilini Use traits to perform conversion from C (*draft*) [#21]
+
+[#16]: https://github.com/lightningdevkit/ldk-c-bindings/pull/16
+[#21]: https://github.com/lightningdevkit/ldk-c-bindings/pull/21
+
 ### BDK-JNI
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
