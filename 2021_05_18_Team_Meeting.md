@@ -7,6 +7,7 @@ Attendees:
 
 ### General
 
+* @afilini release 0.7.0
 * @johncantrell97 compact block filter peer discovery
 * @ishi C bindings for flutter support (to sign a psbt)
 
