@@ -14,19 +14,26 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
 
-* 
+* @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
+* @tcharding Fix nightly Clippy warnings [#338] • Approved
+* @LLFourn Roll blockchain tests proc macro into normal macro [#347] • Draft
+* @RCasatta Bitcoin core RPC backend [#348] • Draft
+* @futurepaul Return AddressInfo from get_address to allow access to index [#349] • Review required 
 
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
-[#333]: https://github.com/bitcoindevkit/bdk/pull/333
-[#336]: https://github.com/bitcoindevkit/bdk/pull/336
+[#338]: https://github.com/bitcoindevkit/bdk/pull/338
+[#347]: https://github.com/bitcoindevkit/bdk/pull/347
+[#348]: https://github.com/bitcoindevkit/bdk/pull/348
+[#349]: https://github.com/bitcoindevkit/bdk/pull/349
+
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
 
-* 
+* @RCasatta assert_matches! [#344]
 
-[#334]: https://github.com/bitcoindevkit/bdk/issues/334
+[#344]: https://github.com/bitcoindevkit/bdk/issues/344
 
 #### [Closed Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18+)
 
@@ -35,8 +42,10 @@ Attendees:
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
 * @vmenond extended bdk-cli key derive to output xprv [#25] 
+* @rajarshimaitra Compact filter [#26] • Changes requested 
 
 [#25]: https://github.com/bitcoindevkit/bdk-cli/issues/25
+[#26]: https://github.com/bitcoindevkit/bdk-cli/issues/26
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
 
@@ -56,7 +65,7 @@ Attendees:
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* TBD
+* None
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
@@ -64,15 +73,17 @@ Attendees:
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
 
-* None
+* @thunderbiscuit Bug related to errors thrown by bdk-jni [#28] 
+
+[#28]: https://github.com/bitcoindevkit/bdk-jni/issues/28
 
 ### bitcoindevkit.org
 
 #### [Open PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-* None
+* @afilini Add release notes for v0.7.0 [#44] 
 
-[#41]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/41
+[#44]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/44
 
 #### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
 
