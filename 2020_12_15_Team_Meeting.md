@@ -28,7 +28,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, thunderb
 * @notmandatory Add docs to the 'wallet' module [#223](https://github.com/bitcoindevkit/bdk/pull/223)
 * @eupn bugfix: keep BTreeMap for SignersContainer [#229](https://github.com/bitcoindevkit/bdk/pull/229)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2020-12-01..2020-12-15+)
+#### [Closed PRs (25)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2020-12-01..2020-12-15+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-01..2020-12-15+)
 
@@ -42,7 +42,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, thunderb
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-01..2020-12-15+)
+#### [Closed PRs (1)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-01..2020-12-15+)
 * @thunderbiscuit Update Readme [#22](https://github.com/bitcoindevkit/bdk-jni/pull/22)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-01..2020-12-15+)
