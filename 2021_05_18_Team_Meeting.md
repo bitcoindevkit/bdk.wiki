@@ -28,7 +28,7 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 [#349]: https://github.com/bitcoindevkit/bdk/pull/349
 
 
-#### [Closed PRs (11)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18+)
+#### [Closed PRs (11)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
 
