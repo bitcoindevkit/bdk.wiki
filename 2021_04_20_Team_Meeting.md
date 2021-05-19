@@ -23,7 +23,7 @@ Attendees: 0xvaccaro, afilini, johncantrell97, kevinmulcrone, LLFourn, moneyball
 [#312]: https://github.com/bitcoindevkit/bdk/pull/312
 [#333]: https://github.com/bitcoindevkit/bdk/pull/333
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-06..2021-04-20+)
+#### [Closed PRs (10)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-04-06..2021-04-20+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
@@ -47,7 +47,7 @@ Attendees: 0xvaccaro, afilini, johncantrell97, kevinmulcrone, LLFourn, moneyball
 
 [#24]: https://github.com/bitcoindevkit/bdk-cli/issues/24
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
+#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
@@ -71,7 +71,7 @@ Attendees: 0xvaccaro, afilini, johncantrell97, kevinmulcrone, LLFourn, moneyball
 
 [#41]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/41
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
+#### [Closed PRs (3)](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-04-06..2021-04-20+)
 
