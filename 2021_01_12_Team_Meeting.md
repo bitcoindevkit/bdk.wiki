@@ -22,7 +22,7 @@ Attendees: afilini, fode, justinmoon, LLFourn, Murch, notmandatory, RCasatta, re
 * @RCasatta Permit to not set timeout in ElectrumBlockchainConfig [#263](https://github.com/bitcoindevkit/bdk/pull/258) • Draft
 * @afilini descriptor: Use `DescriptorError` instead of `Error` when reasonable [#264](https://github.com/bitcoindevkit/bdk/pull/264)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2020-12-15..2021-01-12+)
+#### [Closed PRs (23)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2020-12-15..2021-01-12+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
 
@@ -44,7 +44,7 @@ Attendees: afilini, fode, justinmoon, LLFourn, Murch, notmandatory, RCasatta, re
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
+#### [Closed PRs (5)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
 
@@ -55,7 +55,7 @@ Attendees: afilini, fode, justinmoon, LLFourn, Murch, notmandatory, RCasatta, re
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
+#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2020-12-15..2021-01-12+) 
     
