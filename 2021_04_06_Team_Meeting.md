@@ -30,7 +30,7 @@ Attendees: 0xvaccaro, afilini, johnsBeharry, LLFourn, Murch, notmandatory, RCasa
 [#319]: https://github.com/bitcoindevkit/bdk/pull/319
 [#321]: https://github.com/bitcoindevkit/bdk/pull/321
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-23..2021-04-06+)
+#### [Closed PRs (7)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-03-23..2021-04-06+)
 
 * @LLFourn Use tagged serialization for blockchain config [#314]
 * @da-kami Avoid over-/underflow error in coin_select [#320]
@@ -54,7 +54,7 @@ Attendees: 0xvaccaro, afilini, johnsBeharry, LLFourn, Murch, notmandatory, RCasa
 
 [#24]: https://github.com/bitcoindevkit/bdk-cli/issues/24
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
+#### [Closed PRs (1)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
@@ -66,7 +66,7 @@ Attendees: 0xvaccaro, afilini, johnsBeharry, LLFourn, Murch, notmandatory, RCasa
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
+#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+) 
 
@@ -76,7 +76,7 @@ Attendees: 0xvaccaro, afilini, johnsBeharry, LLFourn, Murch, notmandatory, RCasa
 
 * None
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
+#### [Closed PRs (6)](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-03-23..2021-04-06+)
 
