@@ -22,7 +22,7 @@ Attendees: afilini, justinmoon, Murch, notmandatory, tcharding, thunderbiscuit
 * @afilini Fix the crate version in `src/lib.rs` [#273](https://github.com/bitcoindevkit/bdk/pull/273)
 * @afilini [keys] Improve the API of `DerivableKey`[#274](https://github.com/bitcoindevkit/bdk/pull/274)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-12..2021-01-26+)
+#### [Closed PRs (7)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-12..2021-01-26+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
 
@@ -36,7 +36,7 @@ Attendees: afilini, justinmoon, Murch, notmandatory, tcharding, thunderbiscuit
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
+#### [Closed PRs (2)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
 
@@ -47,7 +47,7 @@ Attendees: afilini, justinmoon, Murch, notmandatory, tcharding, thunderbiscuit
 
 #### [Open PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aopen+sort%3Acreated-asc)
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
+#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-12..2021-01-26+) 
 
