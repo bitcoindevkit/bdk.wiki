@@ -26,7 +26,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, tchardin
 [#269]:https://github.com/bitcoindevkit/bdk/pull/269
 [#279]:https://github.com/bitcoindevkit/bdk/pull/279
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-26..2021-02-09+)
+#### [Closed PRs (10)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-01-26..2021-02-09+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
 
@@ -46,7 +46,7 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, tchardin
 
 [#14]: https://github.com/bitcoindevkit/bdk-cli/pull/14
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
+#### [Closed PRs (1)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
 
@@ -58,6 +58,6 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, tchardin
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
-#### [Closed PRs](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
+#### [Closed PRs (1)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+)
 
 #### [New Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-01-26..2021-02-09+) 
