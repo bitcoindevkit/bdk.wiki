@@ -28,15 +28,15 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 [#349]: https://github.com/bitcoindevkit/bdk/pull/349
 
 
-#### [Closed PRs (11)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18)
+#### [Closed PRs (11)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-17)
 
-#### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
 * @RCasatta assert_matches! [#344]
 
 [#344]: https://github.com/bitcoindevkit/bdk/issues/344
 
-#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18+)
+#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-17+)
 
 ### BDK-CLI
 
@@ -48,15 +48,15 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 [#25]: https://github.com/bitcoindevkit/bdk-cli/issues/25
 [#26]: https://github.com/bitcoindevkit/bdk-cli/issues/26
 
-#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [Closed PRs (0)](https://github.com/bitcoindevkit/bdk-cli/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
-#### [New Issues (0)](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [New Issues (0)](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
-#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-18+)
+#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-17+)
 
 ### ldk-c-bindings
 
-#### [New PRs](https://github.com/lightningdevkit/ldk-c-bindings/pulls?q=is%3Apr+author%3Aafilini+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [New PRs](https://github.com/lightningdevkit/ldk-c-bindings/pulls?q=is%3Apr+author%3Aafilini+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
 * @afilini Minor cleanup/refactoring (*merged*) [#16]
 * @afilini Use traits to perform conversion from C (*draft*) [#21]
@@ -70,13 +70,13 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 
 [#26]: https://github.com/bitcoindevkit/bdk-jni/pull/26
 
-#### [Closed PRs (2)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [Closed PRs (2)](https://github.com/bitcoindevkit/bdk-jni/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
-#### [New Issues (0)](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [New Issues (0)](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
 [#28]: https://github.com/bitcoindevkit/bdk-jni/issues/28
 
-#### [Closed Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [Closed Issues](https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
 * @thunderbiscuit Bug related to errors thrown by bdk-jni [#28] 
 
@@ -88,10 +88,10 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 
 [#44]: https://github.com/bitcoindevkit/bitcoindevkit.org/pull/44
 
-#### [Closed PRs (1)](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [Closed PRs (1)](https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=is%3Apr+is%3Aclosed++sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
-#### [New Issues (0)](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [New Issues (0)](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
-#### [Closed Issues (0)](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+created%3A2021-05-04..2021-05-18+)
+#### [Closed Issues (0)](https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
 
 [#30]: https://github.com/bitcoindevkit/bitcoindevkit.org/issues/30
