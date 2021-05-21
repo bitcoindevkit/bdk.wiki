@@ -13,7 +13,7 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 
 ### BDK
 
-#### [Open PRs](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Aopen+is%3Apr+sort%3Acreated-asc)
+#### [Open PRs (5)](https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C2021-05-18+-closed%3A%3C2021-05-18+sort%3Acreated-asc+)
 
 * @davemo88 split Signer into InputSigner and TransactionSigner [#312] • Draft
 * @tcharding Fix nightly Clippy warnings [#338] • Approved
@@ -28,15 +28,15 @@ Attendees: afilini, futurepaul, ishi, johncantrell97, Murch, notmandatory, Raj, 
 [#349]: https://github.com/bitcoindevkit/bdk/pull/349
 
 
-#### [Closed PRs (11)](https://github.com/bitcoindevkit/bdk/pulls?q=is%3Apr+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-17)
+#### [Closed PRs (10)](https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A2021-05-04..2021-05-17+sort%3Acreated-asc+)
 
-#### [New Issues](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc+created%3A2021-05-04..2021-05-17+)
+#### [New Issues (1)](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A2021-05-04..2021-05-17+sort%3Acreated-asc+)
 
 * @RCasatta assert_matches! [#344]
 
 [#344]: https://github.com/bitcoindevkit/bdk/issues/344
 
-#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aclosed+sort%3Acreated-asc+closed%3A2021-05-04..2021-05-17+)
+#### [Closed Issues (0)](https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A2021-05-04..2021-05-17++sort%3Acreated-asc)
 
 ### BDK-CLI
 
