@@ -1,7 +1,7 @@
 :MeetingDay: Tuesday
-:MeetingDate: 2020-10-06
+:MeetingDate: 2020-09-22
 :MeetingTime: 17:00 UTC
-:DateRange: 2020-09-..2020-09-21
+:DateRange: 2020-09-08..2020-09-21
 
 ## Biweekly Team Meetings 
 
