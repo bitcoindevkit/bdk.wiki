@@ -14,14 +14,14 @@ Attendees: afilini, justinmoon, LLFourn, Murch, notmandatory, RCasatta, thunderb
 * @justinmoon square crypto grant
 * @thunderbiscuit https://github.com/thunderbiscuit/padawan-wallet[padawan-wallet]
 * `0.2.0` release 
-  * required issues and PRs tagged to release
-  * see https://github.com/bitcoindevkit/bdk/projects/1[project board]
+** required issues and PRs tagged to release
+** see https://github.com/bitcoindevkit/bdk/projects/1[project board]
 * Skip next team meeting on Dec 29? Yes, next team chat will be Jan 12
 * Requested Pairing and/or Tech Talks
-  * general code walk through with Alekos
-  * no-std and microcontrollers with Justin and Alekos
-  * machine learning for fee estimation with Riccardo
-  * LDK language bindings with Arik
+** general code walk through with Alekos
+** no-std and microcontrollers with Justin and Alekos
+** machine learning for fee estimation with Riccardo
+** LDK language bindings with Arik
 
 ### BDK
 
