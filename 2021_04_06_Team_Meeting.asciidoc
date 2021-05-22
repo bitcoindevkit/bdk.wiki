@@ -1,0 +1,59 @@
+:MeetingDay: Tuesday
+:MeetingDate: 2021-04-06
+:MeetingTime: 20:00 UTC
+:DateRange: 2021-03-23..2021-04-05
+
+## Biweekly Team Meetings 
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
+
+Attendees: 0xvaccaro, afilini, johnsBeharry, LLFourn, Murch, notmandatory, RCasatta, thunderbiscuit
+
+### General
+
+* Alekos receives https://brink.dev/blog/2021/03/31/grantees/[Brink grant]! 
+* Feature freeze for 0.6.0 starts tomorrow 4/7 until release ~4/14
+* @lvaccaro, https://github.com/lvaccaro/btctipserver[btctipserver] 
+* @RCasatta, https://bitcoindevkit.org/blog/2021/03/descriptor-based-paper-wallets/[rusty-paper-wallet blog post]
+* @alekos, ffi-bindings https://www.youtube.com/playlist?list=PLI3WGAPhdaQJdLxfspfiBeW4sI-hJvixs[work stream videos]
+
+### BDK
+
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (5)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (1)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
+
+### BDK-CLI
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (1)]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### BDK-JNI
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (1)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### bitcoindevkit.org
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (6)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (1)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
