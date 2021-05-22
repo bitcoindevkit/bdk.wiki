@@ -1,0 +1,72 @@
+:MeetingDay: Tuesday
+:MeetingDate: 2020-11-03
+:MeetingTime: 20:00 UTC
+:DateRange: 2020-10-20..2020-11-02
+
+## Biweekly Team Meetings 
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
+
+Attendees: afilini, danielabrozzoni, Gus, justinmoon, LLFourn, moneyball, Murch, notmandatory, RCasatta, remyers, shesek, thunderbiscuit, ulrichard
+
+### General
+* wiki notes
+* @justinmoon Junction and multisig wallets
+* @shesek BWT --descriptor
+* Riccardo joining in Nov
+
+### BDK
+
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (3)]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (8)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (8)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
+
+### BDK-CLI
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### BDK-JNI
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (3)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### bitcoindevkit.org
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (1)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (1)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+    
+### BDWallet (USC Student Team)
+
+#### Highlights of recent commits
+* @notmandatory add build variants for testnet (dev) and regtest (local)
+* @notmandatory Add Bitstamp TickerService, use in BalanceFragment
+* @ethanasm Sat / Btc conversion display working
+* @lazertazer cleanup & document a bit
+* @zhan307 Fixed can not shared address bug
+* @zhan307 Embded bitcoin graph
+* @ethanasm Number formatting on balance page + web widget uses Bitstamp price
+* @ethanasm Sending functionality now working
+
+#### New Issues
+* @ethanasm Two exceptions from app.sync() #12
