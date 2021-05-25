@@ -12,7 +12,7 @@ Attendees:
 
 ### General
 
-* TBD
+* @rcassata https://github.com/rust-bitcoin/bitcoin_hashes/pull/127:[bitcoin_hashes std/no_std (alternative) PR #127]
 
 ### BDK
 
