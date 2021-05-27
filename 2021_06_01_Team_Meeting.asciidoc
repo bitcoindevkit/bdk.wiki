@@ -12,6 +12,7 @@ Attendees:
 
 ### General
 
+* https://twitter.com/sqcrypto/status/1396858235676762120[Introducing] @ConorOkus
 * @futurepaul Bitcoin2021 BDK workshop
 
 ### BDK
