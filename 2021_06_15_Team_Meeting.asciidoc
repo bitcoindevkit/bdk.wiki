@@ -12,7 +12,7 @@ Attendees: TBD
 
 ### General
 
-* TBD
+* @Raj Should we create a compact block filters branch?
 
 ### BDK
 
