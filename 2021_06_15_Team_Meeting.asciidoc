@@ -14,6 +14,7 @@ Attendees: TBD
 
 * @afilini BDK 0.8.0 released 🎉
 * @Raj Should we create a compact block filters branch?
+* @thunderbiscuit https://github.com/thunderbiscuit/padawan-wallet[Padawan Wallet] ready for testers
 * @notmandatory experimenting with https://github.com/notmandatory/bdk-ffi[FFI and JPA] for language bindings
 
 ### BDK
