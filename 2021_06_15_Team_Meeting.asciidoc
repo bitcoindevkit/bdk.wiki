@@ -8,7 +8,7 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
 
-Attendees: TBD
+Attendees: afilini, LLFourn, notmandatory, Raj, RCasatta, thunderbiscuit, xdrpx
 
 ### General
 
@@ -18,6 +18,7 @@ Attendees: TBD
 * @thunderbiscuit https://github.com/thunderbiscuit/padawan-wallet[Padawan Wallet] ready for testers
 * @notmandatory experimenting with https://github.com/notmandatory/bdk-ffi[FFI and JNA] for language bindings
 * @ConorOkus project started for LDK website refresh, BDK refresh to follow
+* @LLFourn thoughts on a lower level BDK API to support applications in addition to existing higher level Wallet API
 
 ### BDK
 
