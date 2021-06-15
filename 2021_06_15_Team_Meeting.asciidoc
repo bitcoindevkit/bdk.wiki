@@ -16,7 +16,7 @@ Attendees: TBD
 * Taproot! 🥕 https://github.com/rust-bitcoin/rust-bitcoin/issues/503[rust-bitcoin] & https://github.com/rust-bitcoin/rust-miniscript/issues?q=is%3Aissue+is%3Aopen+taproot[rust-miniscript]
 * @Raj Should we create a compact block filters branch?
 * @thunderbiscuit https://github.com/thunderbiscuit/padawan-wallet[Padawan Wallet] ready for testers
-* @notmandatory experimenting with https://github.com/notmandatory/bdk-ffi[FFI and JPA] for language bindings
+* @notmandatory experimenting with https://github.com/notmandatory/bdk-ffi[FFI and JNA] for language bindings
 * @ConorOkus project started for LDK website refresh, BDK refresh to follow
 
 ### BDK
