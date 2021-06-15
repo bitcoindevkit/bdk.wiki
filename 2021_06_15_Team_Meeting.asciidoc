@@ -12,7 +12,7 @@ Attendees: TBD
 
 ### General
 
-* @afilini BDK 0.8.0 released 🎉
+* @afilini https://github.com/bitcoindevkit/bdk/blob/master/CHANGELOG.md#v080---v070[BDK 0.8.0] released 🎉
 * Taproot! 🥕 https://github.com/rust-bitcoin/rust-bitcoin/issues/503[rust-bitcoin] & https://github.com/rust-bitcoin/rust-miniscript/issues?q=is%3Aissue+is%3Aopen+taproot[rust-miniscript]
 * @Raj Should we create a compact block filters branch?
 * @thunderbiscuit https://github.com/thunderbiscuit/padawan-wallet[Padawan Wallet] ready for testers
