@@ -12,7 +12,8 @@ Attendees:
 
 ### General
 
-* 
+* BDK feature freeze for `v0.9.0` tomorrow June 30, release ~July 07
+* @notmandatory design review next week for https://github.com/notmandatory/bdk-ffi[FFI and JNA] language bindings
 
 ### BDK
 
