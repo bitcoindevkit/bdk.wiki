@@ -15,6 +15,7 @@ Attendees:
 * BDK feature freeze for `v0.9.0` tomorrow June 30, release ~July 07
 * https://summerofbitcoin.org[Summer of Bitcoin] tutorial opportunity, to follow https://chaincode.gitbook.io/seminars/bitcoin-protocol-development/script-wallets[Chaincode Labs curriculum] 
 * @notmandatory design review next week for https://github.com/notmandatory/bdk-ffi[FFI and JNA] language bindings
+* @thunderbiscuit https://thunderbiscuit.github.io/mastering-lightning-reading-club/["Mastering Lightning" reading group] 
 
 ### BDK
 
