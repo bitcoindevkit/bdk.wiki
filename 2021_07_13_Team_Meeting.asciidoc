@@ -12,10 +12,12 @@ Attendees:
 
 ### General
 
-* Release `0.9.0`
-* @Thunderbiscuit https://thunderbiscuit.github.io/summerofbitcoin-wallet/:["Summer of Bitcoin" Wallet Workshop]
-* @Thunderbiscuit https://thunderbiscuit.github.io/mastering-lightning-reading-club/:["Mastering Lightning" Reading Club]
-* https://summerofbitcoin.org/["Summer of Bitcoin"] mentees @notmandatory: https://github.com/sandipndev:[@sandipndev], and @Thunderbiscuit: https://github.com/sunidhi64:[@sunidhi64], https://github.com/mbcse:[@mbcse]
+* @afilini `bdk` Release `0.9.0` 🏗️ and @notmandatory `bdk-cli` and `bdk-jni` releases to follow
+* @Thunderbiscuit https://thunderbiscuit.github.io/summerofbitcoin-wallet/["Summer of Bitcoin" Wallet Workshop]
+* @Thunderbiscuit https://thunderbiscuit.github.io/mastering-lightning-reading-club/["Mastering Lightning" Reading Club]
+* https://summerofbitcoin.org/["Summer of Bitcoin"] mentees 
+  - @notmandatory: https://github.com/sandipndev[@sandipndev]
+  - @Thunderbiscuit: https://github.com/sunidhi64[@sunidhi64], https://github.com/mbcse[@mbcse]
 
 ### BDK
 
