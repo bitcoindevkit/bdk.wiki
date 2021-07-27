@@ -16,7 +16,7 @@ Attendees:
 * @johncantrell97 "nSequence per input" question
 * @notmandatory @Sandipan upgrades to `rust-bitcoin` `0.27.0`?
 * @ulrichard using testutils outside of `bdk` crate (ie. for `bdk-reserves`)
-* @raj testing for new `compact_filters` work
+* @raj testing framework for new `compact_filters` work
 
 ### BDK
 
