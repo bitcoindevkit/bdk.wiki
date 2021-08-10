@@ -12,9 +12,9 @@ Attendees:
 
 ### General
 
-* `bdk` release `0.10.0`
-* Are we ready to try Discord threads?
-
+* @afilini `bdk` release `0.10.0`
+* @notmandatory Are we ready to try Discord threads?
+* @notmandatory USC Fall senior CS capstone project
 
 ### BDK
 
