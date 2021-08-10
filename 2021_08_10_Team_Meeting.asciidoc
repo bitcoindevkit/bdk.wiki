@@ -13,6 +13,7 @@ Attendees:
 ### General
 
 * `bdk` release `0.10.0`
+* Are we ready to turn on Discord threads?
 
 
 ### BDK
