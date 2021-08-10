@@ -15,7 +15,6 @@ Attendees:
 * @afilini `bdk` release `0.10.0`
 * @LLFourn https://github.com/LLFourn/gun[gun] project
 * @notmandatory Are we ready to try Discord threads?
-* @notmandatory USC Fall senior CS capstone project
 
 ### BDK
 
