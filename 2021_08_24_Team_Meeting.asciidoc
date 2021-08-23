@@ -6,7 +6,7 @@
 ## Biweekly Team Meetings 
 
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
-Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 🎉 
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
 
 Attendees: 
 
@@ -14,7 +14,7 @@ Attendees:
  
 * Rebase open PRs, dependencies updated: `bitcoin` to ^0.27, `miniscript` ^6.0
 * Feature freeze for 0.11.0 is this Wed 8/25
-* @afilini https://bip174.org/[bip174.org] (see https://twitter.com/afilini/status/1428405103145390081?s=20[tweet])
+* @afilini https://bip174.org/[bip174.org] (see https://twitter.com/afilini/status/1428405103145390081?s=20[tweet]) 🎉 
  
 ### BDK
 
