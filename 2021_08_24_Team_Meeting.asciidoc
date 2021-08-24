@@ -16,6 +16,7 @@ Attendees: LLFourn, notmandatory, Raj, tcharding, thunderbiscuit
 * Feature freeze for 0.11.0 is this Wed 8/25
 * @afilini https://bip174.org/[bip174.org] (see https://twitter.com/afilini/status/1428405103145390081?s=20[tweet]) 🎉 
 * @LLFourn looking for help testing https://github.com/LLFourn/gun[gun] project
+* @thunderbiscuit looking for spare testnet coins and help testing https://github.com/thunderbiscuit/padawan-wallet[padawan-wallet]
 * @tcharding looking into integrating https://github.com/cloudhead/nakamoto[nakamoto] with bdk 
 
 ### BDK
