@@ -12,7 +12,7 @@ Attendees: TBD
 
 ### General
  
-* TBD
+* Need input on https://www.figma.com/file/DrQtd4mLRi9MiZb4IzETB9/Lightning-dev-kit-site?node-id=163%3A35810[logo] and timeline for new BDK website based on new https://ldk-docs-preview.netlify.app/[LDK site]
 
 ### BDK
 
