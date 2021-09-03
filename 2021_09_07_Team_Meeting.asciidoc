@@ -12,6 +12,9 @@ Attendees: TBD
 
 ### General
  
+* Release `0.11.0` :tada: 
+* Maintaining and/or up-streaming changes to `rust-bitcoincore-rpc`
+* How to handle adding new fields to structs (see https://github.com/bitcoindevkit/bdk/pull/429[#429])
 * Need input on https://www.figma.com/file/DrQtd4mLRi9MiZb4IzETB9/Lightning-dev-kit-site?node-id=163%3A35810[logo] and timeline for new BDK website based on new https://ldk-docs-preview.netlify.app/[LDK site]
 
 ### BDK
