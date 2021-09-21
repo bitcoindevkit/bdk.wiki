@@ -17,7 +17,7 @@ Attendees:
   - @afilini at https://chaos.hcpp.cz/[HCPP21] Oct 1-3 in Prague
   - @thunderbiscuit at https://tabconf.com/[TABConf21] Nov 4-6 in Atlanta
 * Work continues on new https://bdk-docs-preview.netlify.app/[BDK website]
-* Should we do a BDK hackathon?
+* Who wants to do a BDK hackathon?
 
 ### BDK
 
