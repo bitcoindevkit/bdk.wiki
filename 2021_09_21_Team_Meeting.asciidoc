@@ -12,6 +12,7 @@ Attendees:
 
 ### General
  
+* Upcoming `bdk` https://github.com/bitcoindevkit/bdk/milestones[milestones]
 * Upcoming events  
   - @afilini at https://chaos.hcpp.cz/[HCPP21] Oct 1-3 in Prague
   - @thunderbiscuit at https://tabconf.com/[TABConf21] Nov 4-6 in Atlanta
