@@ -1,5 +1,5 @@
 :MeetingDay: Tuesday
-:MeetingDate: 2021-09-21
+:MeetingDate: 2021-10-05
 :MeetingTime: 20:00 UTC
 :DateRange: 2021-09-21..2021-10-04
 
@@ -8,7 +8,7 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
 
-Attendees: 
+Attendees: afilini, ConorOkus, ishi, notmandatory, Raj, RCasatta, thunderbiscuit
 
 ### General
  
