@@ -18,10 +18,14 @@ Attendees:
 :uniffi-rs: https://github.com/mozilla/uniffi-rs
 :sob: https://summerofbitcoin.org/
 :sob-ideas: https://docs.google.com/document/d/1wQV5rhZ5DC5HO89K5-AVWkZLK3-QhqVPjjPQDwHzSZc/
+:tab-workshop: https://tabconf.com/event/morning-workshops/
+:pp-meetup-3: https://www.paralelnipolis.cz/3rd-global-bitcoin-meetup-with-speakers-from-5-countries/
 
+* New Vuepress based {bdk-home}[bitcoindevkit.org] website soft launched
 * Feature freeze for `bdk` `0.13.0` is tomorrow (Oct 20)
 * Upcoming `bdk` {milestones}[milestones]
-* New Vuepress based {bdk-home}[bitcoindevkit.org] website soft launched
+* Thunderbiscuit BDK workshop on November 4 at {tab-workshop}[TAB 2021 Conference]
+* Alekos speaking on November 6 at {pp-meetup-3}[Paralelní Polis 3rd Global Bitcoin Meetup]
 * {sob}["Summer of Bitcoin"] project ideas due this December, see {sob-ideas}[template]
 * New {bdk-ffi}[bdk-ffi] proof of concept using {uniffi-rs}[uniffi-rs]
 
