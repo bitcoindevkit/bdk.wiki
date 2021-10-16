@@ -22,7 +22,7 @@ Attendees:
 :pp-meetup-3: https://www.paralelnipolis.cz/3rd-global-bitcoin-meetup-with-speakers-from-5-countries/
 
 * New Vuepress based {bdk-home}[bitcoindevkit.org] website soft launched
-* Feature freeze for `bdk` `0.13.0` is tomorrow (Oct 20)
+* Feature freeze for `bdk` `0.13.0` is tomorrow, October 20
 * Upcoming `bdk` {milestones}[milestones]
 * Thunderbiscuit BDK workshop on November 4 at {tab-workshop}[TAB 2021 Conference]
 * Alekos speaking on November 6 at {pp-meetup-3}[Paralelní Polis 3rd Global Bitcoin Meetup]
