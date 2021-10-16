@@ -11,8 +11,13 @@ Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
 Attendees: 
 
 ### General
+
+:uniffi-rs: https://github.com/mozilla/uniffi-rs
+:sob: https://summerofbitcoin.org/
+:sob-ideas: https://docs.google.com/document/d/1wQV5rhZ5DC5HO89K5-AVWkZLK3-QhqVPjjPQDwHzSZc/
  
-* "Summer of Bitcoin" project proposals
+* {sob}["Summer of Bitcoin"] project ideas due this December, see {sob-ideas}[template]
+* New `bdk-ffi` {uniffi-rs}[uniffi-rs] proof of concept  
 
 ### BDK
 
