@@ -12,7 +12,7 @@ Attendees:
 
 ### General
 
-:milestones: https://github.com/bitcoindevkit/bdk/milestones
+:milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
 :bdk-home: https://bitcoindevkit.org
 :bdk-ffi: https://github.com/notmandatory/bdk-ffi
 :uniffi-rs: https://github.com/mozilla/uniffi-rs
