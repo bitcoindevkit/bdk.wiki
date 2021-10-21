@@ -1,0 +1,70 @@
+:MeetingDay: Tuesday
+:MeetingDate: 2021-11-02
+:MeetingTime: 20:00 UTC
+:DateRange: 2021-10-19..2021-11-01
+
+## Biweekly Team Meetings 
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
+
+Attendees: 
+
+### General
+
+:milestones: https://github.com/bitcoindevkit/bdk/milestones
+:bdk-home: https://bitcoindevkit.org
+:bdk-ffi: https://github.com/notmandatory/bdk-ffi
+:uniffi-rs: https://github.com/mozilla/uniffi-rs
+:sob: https://summerofbitcoin.org/
+:sob-ideas: https://docs.google.com/document/d/1wQV5rhZ5DC5HO89K5-AVWkZLK3-QhqVPjjPQDwHzSZc/
+:tab-workshop: https://tabconf.com/event/morning-workshops/
+:pp-meetup-3: https://www.paralelnipolis.cz/3rd-global-bitcoin-meetup-with-speakers-from-5-countries/
+
+* New Vuepress based {bdk-home}[bitcoindevkit.org] website soft launched
+* `bdk` `0.13.0`, bdk-cli `0.3.0`, bdk-jni `0.3.0` released
+* Upcoming `bdk` {milestones}[milestones]
+* Thunderbiscuit BDK workshop on November 4 at {tab-workshop}[TAB 2021 Conference]
+* Alekos speaking on November 6 at {pp-meetup-3}[Paralelní Polis 3rd Global Bitcoin Meetup]
+* {sob}["Summer of Bitcoin"] project ideas due this December, see {sob-ideas}[template]
+* New {bdk-ffi}[bdk-ffi] proof of concept using {uniffi-rs}[uniffi-rs]
+
+### BDK
+
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+
+### BDK-CLI
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+
+### BDK-JNI
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+
+### bitcoindevkit.org
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
