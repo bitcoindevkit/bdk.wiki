@@ -13,20 +13,15 @@ Attendees:
 ### General
 
 :milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
-:bdk-home: https://bitcoindevkit.org
+:bdk0130_released: https://github.com/bitcoindevkit/bdk/releases/tag/v0.13.0
+:rust-bitcoin-tr: https://github.com/orgs/rust-bitcoin/projects/3#card-53894767
 :bdk-ffi: https://github.com/notmandatory/bdk-ffi
 :uniffi-rs: https://github.com/mozilla/uniffi-rs
-:sob: https://summerofbitcoin.org/
-:sob-ideas: https://docs.google.com/document/d/1wQV5rhZ5DC5HO89K5-AVWkZLK3-QhqVPjjPQDwHzSZc/
-:tab-workshop: https://tabconf.com/event/morning-workshops/
-:pp-meetup-3: https://www.paralelnipolis.cz/3rd-global-bitcoin-meetup-with-speakers-from-5-countries/
 
-// * `bdk` `0.13.0`, bdk-cli `0.3.0`, bdk-jni `0.3.0` released
+* `bdk` `0.13.0` {bdk0130_released}[released] :tada:
 * Upcoming `bdk` {milestones}[milestones]
-// * Thunderbiscuit BDK workshop on November 4 at {tab-workshop}[TAB 2021 Conference]
-// * Alekos speaking on November 6 at {pp-meetup-3}[Paralelní Polis 3rd Global Bitcoin Meetup]
-// * {sob}["Summer of Bitcoin"] project ideas due this December, see {sob-ideas}[template]
-// * New {bdk-ffi}[bdk-ffi] proof of concept using {uniffi-rs}[uniffi-rs]
+* Tracking taproot support, `rust-bitcoin` {rust-bitcoin-tr}[project]
+* Artfuldev {bdk-ffi}[bdk-ffi] proof of concept iOS demo using {uniffi-rs}[uniffi-rs]
 
 ### BDK
 
