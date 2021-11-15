@@ -1,0 +1,64 @@
+:MeetingDay: Tuesday
+:MeetingDate: 2021-11-16
+:MeetingTime: 20:00 UTC
+:DateRange: 2021-11-02..2021-11-15
+
+## Biweekly Team Meetings 
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
+
+Attendees: 
+
+### General
+
+:milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
+:bdk0130_released: https://github.com/bitcoindevkit/bdk/releases/tag/v0.13.0
+:rust-bitcoin-tr: https://github.com/orgs/rust-bitcoin/projects/3#card-53894767
+:bdk-ffi: https://github.com/notmandatory/bdk-ffi
+:uniffi-rs: https://github.com/mozilla/uniffi-rs
+
+* `bdk` `0.13.0` {bdk0130_released}[released] :tada:
+* Upcoming `bdk` {milestones}[milestones]
+* Tracking taproot support, `rust-bitcoin` {rust-bitcoin-tr}[project]
+* Artfuldev {bdk-ffi}[bdk-ffi] proof of concept iOS demo using {uniffi-rs}[uniffi-rs]
+
+### BDK
+
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (10)]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (2)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (3)]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
+
+### BDK-CLI
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (1)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### BDK-JNI
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (1)]
+
+https://github.com/bitcoindevkit/bdk-jni/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (1)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
+
+https://github.com/bitcoindevkit/bdk-jni/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
+
+### bitcoindevkit.org
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (1)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (3)]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
