@@ -6,7 +6,8 @@
 ## Biweekly Team Meetings 
 
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
-Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}, 
+https://discord.com/events/753336465005608961/908916448108367912:[Discord event]
 
 Attendees: 
 
