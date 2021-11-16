@@ -29,40 +29,40 @@ Attendees:
 
 ### BDK
 
-https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (4)]
 
-https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (9)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (5)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (5)]
 
 ### BDK-CLI
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (1)]
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (1)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
 
 ### BDK-FFI
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (13)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (25)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (14)]
 
 ### bitcoindevkit.org
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (1)]
