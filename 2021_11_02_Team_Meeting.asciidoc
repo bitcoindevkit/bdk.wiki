@@ -8,7 +8,7 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 
 
-Attendees: 
+Attendees: afilini, artfuldev, johncantrell97, LLFourn, notmandatory, Raj, RCasatta, thunderbiscuit
 
 ### General
 
