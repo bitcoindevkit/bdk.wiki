@@ -24,6 +24,7 @@ Attendees:
 * @afilini BDK {taproot-testing}[taproot testing branch]
 * @afilini "gm taproot :carrot:" {taproot-active}[first P2TR transaction with BDK]! 
 * Summer of Bitcoin 2022 ideas
+* BDK appendix for ["Mastering Bitcoin"](https://github.com/bitcoinbook/bitcoinbook), aantonop looking for contributors
 
 ### BDK
 
