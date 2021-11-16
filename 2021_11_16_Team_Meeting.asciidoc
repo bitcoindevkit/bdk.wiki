@@ -18,12 +18,13 @@ Attendees: afilini, notmandatory, raj, thunderbiscuit
 :rust-bitcoin-tr: https://github.com/orgs/rust-bitcoin/projects/3#card-53894767
 :taproot-testing: https://github.com/afilini/bdk/tree/taproot-testing
 :taproot-active: https://mempool.space/tx/2eb8dbaa346d4be4e82fe444c2f0be00654d8cfd8c4a9a61b11aeaab8c00b272
+:bitcoin-dev: https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2021-November/019598.html
 :mastering-bitcoin: https://github.com/bitcoinbook/bitcoinbook
 
 * `bdk` `0.14.0` {bdk0140_milestone}[feature freeze tomorrow]
 * Upcoming `bdk` {milestones}[milestones]
 * @afilini BDK {taproot-testing}[taproot testing branch]
-* @afilini "gm taproot :carrot:" {taproot-active}[first P2TR transaction with BDK]! 
+* @afilini "gm taproot :carrot:" {taproot-active}[first P2TR transaction with BDK]! 😀 plus mention on {bitcoin-dev}[bitcoin-dev list] !
 * Summer of Bitcoin 2022 ideas
 * BDK appendix for {mastering-bitcoin}["Mastering Bitcoin"], @aantonop looking for contributors
 
