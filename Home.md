@@ -6,10 +6,11 @@
 
 #### Next Meeting
 
-* [2021-11-16 @ 20:00 UTC](2021_11_16_Team_Meeting)
+* [2021-11-30 @ 20:00 UTC](2021_11_30_Team_Meeting)
 
 #### Prior Meeting Notes
 
+* [2021-11-16 @ 20:00 UTC](2021_11_16_Team_Meeting)
 * [2021-11-02 @ 20:00 UTC](2021_11_02_Team_Meeting)
 * [2021-10-19 @ 20:00 UTC](2021_10_19_Team_Meeting)
 * [2021-10-05 @ 20:00 UTC](2021_10_05_Team_Meeting)
