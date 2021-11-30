@@ -15,13 +15,14 @@ Attendees:
 
 :bdk0140_release: https://github.com/bitcoindevkit/bdk/releases/tag/v0.14.0
 :milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
-
+:summer_of_bitcoin_issues: https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+label%3Asummer-of-bitcoin
 :mastering-bitcoin: https://github.com/bitcoinbook/bitcoinbook
 
 * `bdk` {bdk0140_release}[`0.14.0` release] :tada: 
 * Upcoming `bdk` {milestones}[milestones]
 * @thunderbiscuit bdk-python
 * @johncantrell97 LDK integration update
+* {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
 
 ### BDK
 
