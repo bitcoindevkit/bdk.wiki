@@ -22,7 +22,8 @@ Attendees: afilini, jacquesachile, johncantrell97, notmandatory, Raj, thunderbis
 * Upcoming `bdk` {milestones}[milestones]
 * @thunderbiscuit bdk-python
 * @johncantrell97 LDK integration update
-* {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
+* @Raj and @notmandatory {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
+* @thunderbiscuit Cross posting bdk articles to {bitcoin_dev_blog}["Bitcoin dev blog"]
 
 ### BDK
 
