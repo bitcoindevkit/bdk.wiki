@@ -20,6 +20,8 @@ Attendees:
 
 * `bdk` {bdk0140_release}[`0.14.0` release] :tada: 
 * Upcoming `bdk` {milestones}[milestones]
+* @thunderbiscuit bdk-python
+* @johncantrell97 LDK integration update
 
 ### BDK
 
