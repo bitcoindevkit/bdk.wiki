@@ -16,6 +16,7 @@ Attendees: afilini, jacquesachile, johncantrell97, notmandatory, Raj, thunderbis
 :bdk0140_release: https://github.com/bitcoindevkit/bdk/releases/tag/v0.14.0
 :milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
 :summer_of_bitcoin_issues: https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+label%3Asummer-of-bitcoin
+:bitcoin_dev_blog: https://bitcoin-dev.blog/
 :mastering-bitcoin: https://github.com/bitcoinbook/bitcoinbook
 
 * `bdk` {bdk0140_release}[`0.14.0` release] :tada: 
@@ -23,7 +24,7 @@ Attendees: afilini, jacquesachile, johncantrell97, notmandatory, Raj, thunderbis
 * @thunderbiscuit bdk-python
 * @johncantrell97 LDK integration update
 * @Raj and @notmandatory {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
-* @thunderbiscuit Cross posting bdk articles to {bitcoin_dev_blog}["Bitcoin dev blog"]
+* @thunderbiscuit Cross posting bdk articles to {bitcoin_dev_blog}[Bitcoin dev blog]
 
 ### BDK
 
