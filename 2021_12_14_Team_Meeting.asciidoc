@@ -1,7 +1,7 @@
 :MeetingDay: Tuesday
-:MeetingDate: 2021-11-30
+:MeetingDate: 2021-12-14
 :MeetingTime: 20:00 UTC
-:DateRange: 2021-11-16..2021-11-29
+:DateRange: 2021-11-30..2021-12-13
 
 ## Biweekly Team Meetings 
 
