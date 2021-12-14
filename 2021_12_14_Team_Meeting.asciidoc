@@ -17,12 +17,14 @@ Attendees:
 :milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
 :summer_of_bitcoin_issues: https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+label%3Asummer-of-bitcoin
 :bitcoin_dev_blog: https://bitcoin-dev.blog/
+:bdk-python: https://github.com/thunderbiscuit/bdk-python
+:bdkpython: https://pypi.org/project/bdkpython/
 :mastering-bitcoin: https://github.com/bitcoinbook/bitcoinbook
 :bitcoin2022-opensource: https://b.tc/conference/open-source
 
 * `bdk` {bdk0150_freeze}[`0.15.0` freeze] :construction:  
 * Upcoming `bdk` {milestones}[milestones]
-* @thunderbiscuit bdk-python update
+* @thunderbiscuit {bdk-python}[bdk-python] and {bdkpython}[bdkpython] repo update
 * @johncantrell97 LDK integration update
 * @Raj {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
 * Bitcoin 2022 {bitcoin2022-opensource}[open source tickets], Miami Florida April 6-9
