@@ -25,7 +25,6 @@ Attendees:
 * `bdk` {bdk0150_freeze}[`0.15.0` freeze] :construction:  
 * Upcoming `bdk` {milestones}[milestones]
 * @thunderbiscuit {bdk-python}[bdk-python] and {bdkpython}[bdkpython] repo update
-* @johncantrell97 LDK integration update
 * @Raj {summer_of_bitcoin_issues}[Summer of Bitcoin Issues]
 * Bitcoin 2022 {bitcoin2022-opensource}[open source tickets], Miami Florida April 6-9
 
