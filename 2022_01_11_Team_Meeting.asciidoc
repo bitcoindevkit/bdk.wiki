@@ -24,45 +24,46 @@ Attendees:
 :bitcoindevelopers-twitch: https://www.twitch.tv/bitcoindevelopers
 :bitcoindevelopers-youtube: https://www.youtube.com/watch?v=GHSIPltK-mQ
 
-* `bdk` `0.15.0` release :rotating_light:  
+* `bdk` `0.15.0` released :rotating_light:  
 * Upcoming `bdk` {milestones}[milestones]
+* Summer of Bitcoin mentors need to pick which {summer_of_bitcoin_issues}[issue(s)] to mentor
 
 ### BDK
 
-https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (10)]
 
-https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (8)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (8)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (3)]
 
 ### BDK-CLI
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (4)]
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (2)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (1)]
 
 ### BDK-FFI
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
 
 ### bitcoindevkit.org
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (6)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (10)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (4)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
