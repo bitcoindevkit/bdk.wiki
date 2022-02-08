@@ -30,10 +30,9 @@ Attendees:
 :bdkdocs-roadmap: https://github.com/orgs/bitcoindevkit/projects/9/views/4
 :bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
 
-* Upcoming `bdk` {bdklib-roadmap}[roadmap]
 * New {bdk-roadmaps}[roadmaps]
 
-### BDK
+### BDK {bdklib-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (12)]
 
@@ -43,7 +42,7 @@ https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+
 
 https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
 
-### BDK-CLI
+### BDK CLI {bdkcli-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (3)]
 
@@ -53,7 +52,7 @@ https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRang
 
 https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
 
-### BDK-FFI
+### BDK FFI {bdkffi-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (1)]
 
@@ -63,7 +62,7 @@ https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRang
 
 https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (3)]
 
-### bitcoindevkit.org
+### BDK Docs {bdkdocs-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
 
