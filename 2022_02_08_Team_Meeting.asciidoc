@@ -31,6 +31,7 @@ Attendees:
 :bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
 
 * New {bdk-roadmaps}[roadmaps]
+* BDK Hackathon
 
 ### BDK {bdklib-roadmap}[roadmap]
 
