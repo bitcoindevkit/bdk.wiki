@@ -29,11 +29,13 @@ Attendees: afilini, borkbork, danielabrozzoni, johncantrell97, LLFourn, notmanda
 :bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
 :bdkdocs-roadmap: https://github.com/orgs/bitcoindevkit/projects/9/views/4
 :bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
+:sensei-announcement: https://twitter.com/JohnCantrell97/status/1491135343604957187?s=20&t=mqAhdT1Fix6x40CTD_0Fzw
 
 * New {bdk-roadmaps}[roadmaps]
 * @thunderbiscuit BDK Hackathon
 * @afilini livestream with @ConorOkus re: taproot
 * Team backlog prioritization meeting Feb 15 @ 20:00 UTC on discord General voice channel
+* @johncantrell97 {sensei-announcement}[announces Sensei]
  
 ### BDK {bdklib-roadmap}[roadmap]
 
