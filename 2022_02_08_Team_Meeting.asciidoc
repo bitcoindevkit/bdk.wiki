@@ -32,7 +32,8 @@ Attendees:
 
 * New {bdk-roadmaps}[roadmaps]
 * @thunderbiscuit BDK Hackathon
-
+* @afilini livestream with @ConorOkus re: taproot
+ 
 ### BDK {bdklib-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (12)]
