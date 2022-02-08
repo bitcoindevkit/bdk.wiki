@@ -33,6 +33,7 @@ Attendees:
 * New {bdk-roadmaps}[roadmaps]
 * @thunderbiscuit BDK Hackathon
 * @afilini livestream with @ConorOkus re: taproot
+* Team backlog prioritization meeting Feb 15 @ 20:00 UTC on discord General voice channel
  
 ### BDK {bdklib-roadmap}[roadmap]
 
