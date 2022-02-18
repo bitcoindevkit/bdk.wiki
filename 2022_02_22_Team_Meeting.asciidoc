@@ -33,7 +33,7 @@ Attendees:
 
 * @thunderbiscuit BDK Hackathon
 * @afilini https://www.twitch.tv/videos/1293660082[recorded livestream] with @ConorOkus re: taproot 
-* MSRV https://github.com/bitcoindevkit/bdk/pull/547[PR #547 discussion]
+* MSRV https://github.com/bitcoindevkit/bdk/pull/331[issue #331 discussion]
 * https://www.summerofbitcoin.org/project-ideas-details?recordId=recURgqfqgBVUJF13[Summer of Bitcoin Projects]
  
 ### BDK {bdklib-roadmap}[roadmap]
