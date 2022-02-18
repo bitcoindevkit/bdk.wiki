@@ -1,0 +1,78 @@
+:MeetingDay: Tuesday
+:MeetingDate: 2022-02-22
+:MeetingTime: 20:00 UTC
+:DateRange: 2022-02-08..2022-02-21
+
+## Biweekly Team Meetings 
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}, 
+https://discord.com/events/753336465005608961/910288429881913354:[Discord event]
+
+Attendees: 
+
+### General
+
+:bdk0150_freeze: https://github.com/bitcoindevkit/bdk/milestone/11
+:milestones: https://github.com/bitcoindevkit/bdk/milestones?direction=asc&sort=due_date&state=open
+:summer_of_bitcoin_issues: https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+is%3Aopen+label%3Asummer-of-bitcoin
+:bitcoin_dev_blog: https://bitcoin-dev.blog/
+:bdk-python: https://github.com/thunderbiscuit/bdk-python
+:bdkpython: https://pypi.org/project/bdkpython/
+:mastering-bitcoin: https://github.com/bitcoinbook/bitcoinbook
+:bitcoin2022-opensource: https://b.tc/conference/open-source
+:bitcoindevelopers-twitch: https://www.twitch.tv/bitcoindevelopers
+:bitcoindevelopers-youtube: https://www.youtube.com/watch?v=GHSIPltK-mQ
+:csci401: https://web-app.usc.edu/ws/soc_archive/soc/term-20153/course/csci-401/
+:bdklib-roadmap: https://github.com/orgs/bitcoindevkit/projects/6/views/1
+:bdkcli-roadmap: https://github.com/orgs/bitcoindevkit/projects/7/views/1
+:bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
+:bdkdocs-roadmap: https://github.com/orgs/bitcoindevkit/projects/9/views/4
+:bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
+:sensei-announcement: https://twitter.com/JohnCantrell97/status/1491135343604957187?s=20&t=mqAhdT1Fix6x40CTD_0Fzw
+
+* {bdk-roadmaps}[Roadmaps]
+* @thunderbiscuit BDK Hackathon
+* @afilini https://www.twitch.tv/videos/1293660082[recorded livestream] with @ConorOkus re: taproot 
+* MSRV https://github.com/bitcoindevkit/bdk/pull/547[PR #547 discussion]
+* https://www.summerofbitcoin.org/project-ideas-details?recordId=recURgqfqgBVUJF13[Summer of Bitcoin Projects]
+ 
+### BDK {bdklib-roadmap}[roadmap]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+
+### BDK-CLI {bdkcli-roadmap}[roadmap]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+
+### BDK-FFI {bdkffi-roadmap}[roadmap]
+
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+
+### Documentation {bdkdocs-roadmap}[roadmap]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
