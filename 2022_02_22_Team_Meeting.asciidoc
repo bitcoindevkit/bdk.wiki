@@ -31,7 +31,6 @@ Attendees:
 :bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
 :sensei-announcement: https://twitter.com/JohnCantrell97/status/1491135343604957187?s=20&t=mqAhdT1Fix6x40CTD_0Fzw
 
-* {bdk-roadmaps}[Roadmaps]
 * @thunderbiscuit BDK Hackathon
 * @afilini https://www.twitch.tv/videos/1293660082[recorded livestream] with @ConorOkus re: taproot 
 * MSRV https://github.com/bitcoindevkit/bdk/pull/547[PR #547 discussion]
