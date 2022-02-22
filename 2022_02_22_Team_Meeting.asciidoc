@@ -8,8 +8,9 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 🌮, 
 https://discord.com/events/753336465005608961/910288429881913354:[Discord event]
+![Uploading Screenshot from 2022-02-22 12-05-22.png…]()
 
-Attendees: 
+Attendees: AbhiG, afilini, kjain1810, LLFourn, notmandatory, thunderbiscuit, xraid
 
 ### General
 
@@ -35,6 +36,7 @@ Attendees:
 * @afilini https://www.twitch.tv/videos/1293660082[recorded livestream] with @ConorOkus re: taproot 
 * MSRV https://github.com/bitcoindevkit/bdk/pull/331[issue #331 discussion]
 * https://www.summerofbitcoin.org/project-ideas-details?recordId=recURgqfqgBVUJF13[Summer of Bitcoin Projects]
+* https://github.com/bitcoindevkit/bdk/issues/165[Design discussion related to multithreading]
  
 ### BDK {bdklib-roadmap}[roadmap]
 
