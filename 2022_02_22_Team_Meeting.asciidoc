@@ -6,7 +6,7 @@
 ## Biweekly Team Meetings 
 
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
-Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}, 
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime} 🌮, 
 https://discord.com/events/753336465005608961/910288429881913354:[Discord event]
 
 Attendees: 
@@ -38,40 +38,40 @@ Attendees:
  
 ### BDK {bdklib-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (15)]
 
-https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (5)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (3)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (8)]
 
 ### BDK-CLI {bdkcli-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+https://github.com/bitcoindevkit/bdk-cli/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (1)]
 
-https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+https://github.com/bitcoindevkit/bdk-cli/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
 
 ### BDK-FFI {bdkffi-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (2)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (1)]
 
 ### Documentation {bdkdocs-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs ()]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs ()]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues ()]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues ()]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
