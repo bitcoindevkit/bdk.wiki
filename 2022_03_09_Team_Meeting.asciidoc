@@ -9,7 +9,7 @@ Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}, 
 https://discord.com/events/753336465005608961/910288429881913354:[Discord event]
 
-Attendees: 
+Attendees: afilini, danielabrozzoni, johncantrell97, LLFourn, Meadows, notmandatory, Raj, thunderbiscuit, xraid
 
 ### General
 
@@ -36,13 +36,15 @@ Attendees:
 :sensei-announcement: https://twitter.com/JohnCantrell97/status/1491135343604957187?s=20&t=mqAhdT1Fix6x40CTD_0Fzw
 :bdkffi-event: https://discord.com/events/753336465005608961/948750427053256774
 :sob-getting-started-with-org: https://guide.summerofbitcoin.org/the-proposal-round/getting-started-with-an-organization-and-project
+:bdk-cli-videos: https://www.youtube.com/watch?v=2DMnyXLIfCI&list=PLmyfVqsSelG3jSobvpY3GoNKDtAumsrg3
 
 * `bdk-cli` 0.4.0 released
 * `bdk-ffi` and related projects backlog prioritization {bdkffi-event}[March 15 @ 20:00 UTC]
 * Summer of Bitcoin {sob-getting-started-with-org}["Getting started with an organization and project"]
 * New project using (or planning to use) BDK
 * {bitcoin2022}[Bitcoin 2022] Miami Beach April 6-9
- 
+* {bdk-cli-videos}[Check out new bdk-cli videos] created by thunderbiscuit
+
 ### BDK {bdklib-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (16)]
