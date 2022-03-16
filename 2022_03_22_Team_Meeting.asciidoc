@@ -42,7 +42,7 @@ Attendees:
 * {bitcoin2022}[Bitcoin 2022] Miami Beach April 6-9
 * bdk langs and docs call, tomorrow Wed 23rd
 
-### {bdklib-roadmap}[BDK Lib roadmap]
+### BDK Lib {bdklib-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
 
@@ -52,7 +52,7 @@ https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+
 
 https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
 
-### {bdkcli-roadmap}[BDK-CLI roadmap]
+### BDK CLI {bdkcli-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk-cli/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
 
