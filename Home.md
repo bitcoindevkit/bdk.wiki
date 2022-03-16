@@ -4,12 +4,14 @@
 
 [Calendar File](https://gist.githubusercontent.com/notmandatory/3856aa86d2a29032da2aba86d9ba7606/raw/d62c71863d7928cc491ab8d3292d88de903a133c/iCal-BDK-Team-Meeting-Recurring.ics)
 
-#### Next Meeting
+#### Next Meetings
 
-* [2022-03-09 @ 20:00 UTC](2022_03_09_Team_Meeting)
+* [2022-03-22 @ 20:00 UTC Core Lib](2022_03_22_Team_Meeting)
+* [2022-03-23 @ 20:00 UTC Mobile and Docs](2022_03_23_Team_Meeting)
 
 #### Prior Meeting Notes
 
+* [2022-03-09 @ 20:00 UTC](2022_03_09_Team_Meeting)
 * [2022-02-22 @ 20:00 UTC](2022_02_22_Team_Meeting)
 * [2022-02-08 @ 20:00 UTC](2022_02_08_Team_Meeting)
 * [2022-01-25 @ 20:00 UTC](2022_01_25_Team_Meeting)
