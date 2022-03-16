@@ -1,0 +1,29 @@
+:MeetingDay: Wednesday
+:MeetingDate: 2022-03-23
+:MeetingTime: 20:00 UTC
+:DateRange: 2022-03-09..2022-03-22
+
+## Biweekly Langs and Docs Team Meeting
+
+Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
+Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
+
+Attendees: 
+
+:bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
+:bdkkotlin-roadmap: https://github.com/orgs/bitcoindevkit/projects/10/views/1
+:bdkswift-roadmap: https://github.com/orgs/bitcoindevkit/projects/11/views/1
+:bdkpython-roadmap: https://github.com/orgs/bitcoindevkit/projects/12/views/1
+:bdkdocs-roadmap: https://github.com/orgs/bitcoindevkit/projects/9/views/4
+
+### General
+
+* `bdk-ffi` release
+
+### {bdkffi-roadmap}[BDK-FFI roadmap]
+
+### {bdkswift-roadmap}[BDK-Swift roadmap]
+
+### {bdkpython-roadmap}[BDK-Python roadmap] 
+
+### {bdkdocs-roadmap}[Documentation roadmap]
