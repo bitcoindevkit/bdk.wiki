@@ -26,11 +26,7 @@ Attendees:
 :csci401: https://web-app.usc.edu/ws/soc_archive/soc/term-20153/course/csci-401/
 :bdklib-roadmap: https://github.com/orgs/bitcoindevkit/projects/6/views/1
 :bdkcli-roadmap: https://github.com/orgs/bitcoindevkit/projects/7/views/1
-:bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
-:bdkkotlin-roadmap: https://github.com/orgs/bitcoindevkit/projects/10/views/1
-:bdkswift-roadmap: https://github.com/orgs/bitcoindevkit/projects/11/views/1
-:bdkpython-roadmap: https://github.com/orgs/bitcoindevkit/projects/12/views/1
-:bdkdocs-roadmap: https://github.com/orgs/bitcoindevkit/projects/9/views/4
+
 :bdk-roadmaps: https://github.com/orgs/bitcoindevkit/projects?type=beta
 :sensei-announcement: https://twitter.com/JohnCantrell97/status/1491135343604957187?s=20&t=mqAhdT1Fix6x40CTD_0Fzw
 :bdkffi-event: https://discord.com/events/753336465005608961/948750427053256774
@@ -40,7 +36,7 @@ Attendees:
 * `bdk` 0.17.0 release
 * New project using (or planning to use) BDK
 * {bitcoin2022}[Bitcoin 2022] Miami Beach April 6-9
-* bdk langs and docs call, tomorrow Wed 23rd
+* bdk langs and docs call, tomorrow Wed 23rd @ 20:00 UTC
 
 ### BDK Lib {bdklib-roadmap}[roadmap]
 
