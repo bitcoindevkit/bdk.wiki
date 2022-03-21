@@ -1,6 +1,6 @@
 :MeetingDay: Wednesday
-:MeetingDate: 2022-03-23
-:MeetingTime: 20:00 UTC
+:MeetingDate: 2022-03-24
+:MeetingTime: 19:00 UTC
 :DateRange: 2022-03-09..2022-03-22
 
 ## Biweekly Langs and Docs Team Meeting
