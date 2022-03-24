@@ -8,7 +8,7 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
 
-Attendees: 
+Attendees: afilini, artfuldev, notmandatory, thunderbiscuit
 
 :bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
 :bdkkotlin-roadmap: https://github.com/orgs/bitcoindevkit/projects/10/views/1
