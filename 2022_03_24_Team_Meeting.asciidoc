@@ -33,6 +33,16 @@ https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRang
 
 https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
 
+### BDK Kotlin {bdkkotlin-roadmap}[roadmap]
+
+https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
+
+https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (12)]
+
+https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (9)]
+
+https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (6)]
+
 ### BDK Swift {bdkswift-roadmap}[roadmap]
 
 https://github.com/bitcoindevkit/bdk-swift/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
