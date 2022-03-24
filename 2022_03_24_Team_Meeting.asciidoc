@@ -1,4 +1,4 @@
-:MeetingDay: Wednesday
+:MeetingDay: Thursday
 :MeetingDate: 2022-03-24
 :MeetingTime: 19:00 UTC
 :DateRange: 2022-03-09..2022-03-23
