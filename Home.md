@@ -6,11 +6,13 @@
 
 #### Next Meetings
 
-* [2022-03-22 @ 20:00 UTC Core Lib](2022_03_22_Team_Meeting)
-* [2022-03-24 @ 19:00 UTC Langs and Docs](2022_03_24_Team_Meeting)
+* [2022-04-12 @ 20:00 UTC Core Lib](2022_04_12_Team_Meeting)
+* [2022-04-13 @ 20:00 UTC Langs and Docs](2022_04_13_Team_Meeting)
 
 #### Prior Meeting Notes
 
+* [2022-03-22 @ 20:00 UTC Core Lib](2022_03_22_Team_Meeting)
+* [2022-03-24 @ 19:00 UTC Langs and Docs](2022_03_24_Team_Meeting)
 * [2022-03-09 @ 20:00 UTC](2022_03_09_Team_Meeting)
 * [2022-02-22 @ 20:00 UTC](2022_02_22_Team_Meeting)
 * [2022-02-08 @ 20:00 UTC](2022_02_08_Team_Meeting)
