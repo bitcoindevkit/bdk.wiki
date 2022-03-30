@@ -2,8 +2,6 @@
 
 ### Bi-Weekly Team Meetings
 
-[Calendar File](https://gist.githubusercontent.com/notmandatory/3856aa86d2a29032da2aba86d9ba7606/raw/d62c71863d7928cc491ab8d3292d88de903a133c/iCal-BDK-Team-Meeting-Recurring.ics)
-
 #### Next Meetings
 
 * [2022-04-12 @ 20:00 UTC Core Lib](2022_04_12_Team_Meeting)
