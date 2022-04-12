@@ -33,9 +33,10 @@ Attendees:
 :sob-getting-started-with-org: https://guide.summerofbitcoin.org/the-proposal-round/getting-started-with-an-organization-and-project
 :bdk-cli-videos: https://www.youtube.com/watch?v=2DMnyXLIfCI&list=PLmyfVqsSelG3jSobvpY3GoNKDtAumsrg3
 
-* `bdk` 0.18.0 feature freeze April 6 + release April 13
+* `bdk` 0.18.0 +++<s>feature freeze April 6 + release April 13</s>+++ *feature freeze April 13 + release April 20*
 * {bitcoin2022}[Bitcoin 2022] Miami Beach RECAP
-* bdk langs and docs call, Wed April 13 @ 20:00 UTC
+* bdk langs and docs call, Tues April 19 @ 20:00 UTC
+* Steve's https://bitdevsla.org/socratic-seminar-27/:[BitDevsLA presentation]
 
 ### BDK Lib {bdklib-roadmap}[roadmap]
 
