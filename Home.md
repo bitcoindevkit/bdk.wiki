@@ -5,7 +5,7 @@
 #### Next Meetings
 
 * [2022-04-12 @ 20:00 UTC Core Lib](2022_04_12_Team_Meeting)
-* [2022-04-13 @ 20:00 UTC Langs and Docs](2022_04_13_Team_Meeting)
+* [2022-04-19 @ 20:00 UTC Langs and Docs](2022_04_13_Team_Meeting)
 
 #### Prior Meeting Notes
 
