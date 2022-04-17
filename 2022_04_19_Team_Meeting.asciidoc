@@ -22,7 +22,8 @@ Attendees:
 * `bdk-kotlin` release 0.6.0
 * `bdk-swift` release ??
 * `bdk-python` release ??
-* New `bdk-rn` !
+* New https://github.com/LtbLightning/bdk-rn[`bdk-rn`] !
+* New https://github.com/notmandatory/bdk-wasm:[`bdk-wasm`]
 
 ### BDK FFI {bdkffi-roadmap}[roadmap]
 
