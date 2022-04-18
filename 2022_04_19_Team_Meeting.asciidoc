@@ -24,6 +24,7 @@ Attendees:
 * `bdk-python` release ??
 * New https://github.com/LtbLightning/bdk-rn[`bdk-rn`] !
 * New https://github.com/notmandatory/bdk-wasm:[`bdk-wasm`]
+* Repos and releases
 
 ### BDK FFI {bdkffi-roadmap}[roadmap]
 
