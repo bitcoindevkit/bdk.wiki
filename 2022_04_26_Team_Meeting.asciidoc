@@ -45,7 +45,7 @@ https://github.com/bitcoindevkit/bdk/pulls?q=closed%3A{DateRange}\+sort%3Acreate
 
 https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (tbd)]
 
-https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (tbd)
+https://github.com/bitcoindevkit/bdk/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (tbd)]
 
 ### BDK CLI {bdkcli-roadmap}[roadmap]
 
