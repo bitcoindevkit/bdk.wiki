@@ -33,7 +33,7 @@ Attendees:
 :sob-getting-started-with-org: https://guide.summerofbitcoin.org/the-proposal-round/getting-started-with-an-organization-and-project
 :bdk-cli-videos: https://www.youtube.com/watch?v=2DMnyXLIfCI&list=PLmyfVqsSelG3jSobvpY3GoNKDtAumsrg3
 
-* `bdk` 0.18.0 *release April 20*
+* `bdk` 0.18.0 *released April 20*
 * bdk langs and docs call, Tues May 3 @ 20:00 UTC
 * Potential new users: https://unchained.com/:[Unchained], https://galoy.io/:[Galoy]
 
