@@ -24,48 +24,48 @@ Attendees:
 * `bdk-python` release ??
 * New https://github.com/LtbLightning/bdk-rn[`bdk-rn`] !
 * New https://github.com/notmandatory/bdk-wasm:[`bdk-wasm`]
-* Repos and releases
+* Roadmaps and releases
 * Summer of Bitcoin
 
 ### BDK FFI {bdkffi-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (3)]
 
-https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (7)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (9)]
 
-https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-ffi/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (5)]
 
 ### BDK Kotlin {bdkkotlin-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (2)]
 
-https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-kotlin/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (5)]
 
-https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (8)]
 
-https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-kotlin/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (2)]
 
 ### BDK Swift {bdkswift-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bdk-swift/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-swift/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-swift/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-swift/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-swift/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-swift/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (1)]
 
-https://github.com/bitcoindevkit/bdk-swift/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-swift/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
 
 ### BDK Python {bdkpython-roadmap}[roadmap] 
 
-https://github.com/bitcoindevkit/bdk-python/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-python/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-python/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bdk-python/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (0)]
 
-https://github.com/bitcoindevkit/bdk-python/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-python/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (2)]
 
-https://github.com/bitcoindevkit/bdk-python/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bdk-python/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (0)]
 
 ### Documentation {bdkdocs-roadmap}[roadmap]
 
