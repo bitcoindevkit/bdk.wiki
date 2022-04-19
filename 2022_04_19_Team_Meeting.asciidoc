@@ -69,10 +69,10 @@ https://github.com/bitcoindevkit/bdk-python/issues?q=is%3Aissue+closed%3A{DateRa
 
 ### Documentation {bdkdocs-roadmap}[roadmap]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=created%3A%3C{MeetingDate}\+-closed%3A%3C{MeetingDate}+sort%3Acreated-asc+[Open PRs (5)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/pulls?q=closed%3A{DateRange}\+sort%3Acreated-asc+[Closed PRs (3)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+created%3A{DateRange}\+sort%3Acreated-asc+[New Issues (0)]
 
-https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (TBD)]
+https://github.com/bitcoindevkit/bitcoindevkit.org/issues?q=is%3Aissue+closed%3A{DateRange}\+sort%3Acreated-asc+[Closed Issues (1)]
