@@ -8,7 +8,7 @@
 Place: https://discord.gg/ZFF4jbg[Discord General voice channel] +
 Date Time: {MeetingDay} {MeetingDate} at {MeetingTime}
 
-Attendees: 
+Attendees: afilini, artfuldev, BitcoinZavior, Esraa, omeeer, SeverinAlexB, thunderbiscuit
 
 :bdkffi-roadmap: https://github.com/orgs/bitcoindevkit/projects/8/views/4
 :bdkkotlin-roadmap: https://github.com/orgs/bitcoindevkit/projects/10/views/1
@@ -26,6 +26,7 @@ Attendees:
 * New https://github.com/notmandatory/bdk-wasm:[`bdk-wasm`]
 * Roadmaps and releases
 * Summer of Bitcoin
+* https://github.com/bitcoindevkit/bdk-ffi/issues/144:[Release schedule issue]
 
 ### BDK FFI {bdkffi-roadmap}[roadmap]
 
