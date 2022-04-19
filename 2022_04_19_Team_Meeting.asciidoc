@@ -19,7 +19,7 @@ Attendees:
 ### General
 
 * `bdk-ffi` https://github.com/bitcoindevkit/bdk-ffi/releases/tag/v0.5.0:[release 0.5.0]
-* `bdk-kotlin` release 0.6.0
+* `bdk-kotlin` https://github.com/bitcoindevkit/bdk-kotlin/releases/tag/v0.5.2:[release 0.5.2]
 * `bdk-swift` release ??
 * `bdk-python` release ??
 * New https://github.com/LtbLightning/bdk-rn[`bdk-rn`] !
