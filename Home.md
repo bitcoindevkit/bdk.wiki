@@ -2,6 +2,8 @@
 
 ### Bi-Weekly Team Meetings
 
+**Meeting Notes moved [here](https://github.com/bitcoindevkit/.github/issues?q=is%3Aissue+label%3ACall+)**
+
 #### Next Meetings
 
 * [2022-04-26 @ 20:00 UTC Core Lib](2022_04_26_Team_Meeting)
