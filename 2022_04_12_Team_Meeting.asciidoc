@@ -35,8 +35,8 @@ Attendees: afilini, danielabrozzoni, notmandatory, thunderbiscuit
 
 * `bdk` 0.18.0 +++<s>feature freeze April 6 + release April 13</s>+++ *feature freeze April 13 + release April 20*
 * {bitcoin2022}[Bitcoin 2022] Miami Beach RECAP
-  - Alekos + Daniela at https://pleb.fi/miami2022/:[pleb.fi miami 2022]
-  - Steve https://youtu.be/L0Yh6VP6vxU?t=76m18s:[10x open source panel]
+  - Alekos + Daniela at https://pleb.fi/miami2022/[pleb.fi miami 2022]
+  - Steve https://youtu.be/L0Yh6VP6vxU?t=76m18s[10x open source panel]
 * bdk langs and docs call, Tues April 19 @ 20:00 UTC
 * Steve's https://bitdevsla.org/socratic-seminar-27/:[BitDevsLA presentation] and 
 
